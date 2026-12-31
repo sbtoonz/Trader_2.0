@@ -169,6 +169,8 @@ public class NewTrader : MonoBehaviour, Hoverable, Interactable
         return Localization.instance.Localize(m_name);
     }
 
+    public float GetHoverOffset() => 0f;
+
     /// <summary>
     /// 
     /// </summary>

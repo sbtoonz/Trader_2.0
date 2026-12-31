@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.0.61f1
-CRC: 3495435583
+CRC: 4294552996
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 634169370470c33727ff80e332c7af6c
+    Hash: 98cf6214b254a9a6b18f41cc2ca71cb6
   TypeTreeHash:
     serializedVersion: 2
-    Hash: d2c03ecbae7f25fa9108db62dec77f36
+    Hash: a68443fd8df10b53f4eb753585f83353
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: c03b2670458ea303f7c67db42fe0b70e
+    Hash: e4db335e783d6cadce43d940fd6885cb
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -48,6 +48,8 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: f29c8340f2b42184ca6853b29ef5855f, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: c9b0d0e4b560e794882856b79505d3da, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
@@ -80,9 +82,9 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: 5f7fd0124e19a5d4fa56d44840545fb8, type: 3}
+  Script: {fileID: 11500000, guid: f634481f722ec59419377c263b1c4ebd, type: 3}
 - Class: 114
-  Script: {fileID: 11500000, guid: b59e1fd2097a47b69a2f83f8f12df491, type: 3}
+  Script: {fileID: 11500000, guid: 5f7fd0124e19a5d4fa56d44840545fb8, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
 - Class: 114
@@ -124,6 +126,8 @@ ClassTypes:
 - Class: 224
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers:
+- AssemblyName: Sirenix.Serialization
+  ClassName: Sirenix.Serialization.SerializationData
 - AssemblyName: Trader20
   ClassName: ShaderType
 - AssemblyName: Unity.TextMeshPro
@@ -195,8 +199,8 @@ Assets:
 - Assets/Font/AveriaSansLibre-Regular.ttf
 - Assets/Font/Norsebold SDF.asset
 - Assets/Font/AveriaSansLibre-Bold SDF.asset
-- Assets/Prefab_Instance/SalesPanel/Element/NewItemElement.prefab
 - Assets/Font/AveriaSerifLibre-BoldItalic.ttf
+- Assets/Prefab_Instance/FatTroll/Knarr_Refactor.prefab
 - Assets/Font/AveriaSerifLibre-Light.ttf
 - Assets/Font/Norsebold.otf
 - Assets/Prefab_Instance/InteriorEnvironmentZone.prefab

@@ -23,7 +23,16 @@ namespace Trader20
             {
                 if (__instance.m_prefabs.Count <= 0) return;
                 Utilities.LoadAssets(Trader20.AssetBundle, __instance);
-                Trader20.Knarr = __instance.GetPrefab("Knarr");
+
+                // Get the prefab name from config (either "Knarr" or "Knarr_Refactor")
+                string prefabName = KnarrPrefabConfig.GetPrefabName();
+                Trader20.Knarr = __instance.GetPrefab(prefabName);
+
+                if (Trader20.Knarr == null)
+                {
+                    Trader20.knarrlogger.LogError($"[Trader2.0] Failed to load {prefabName} prefab! Make sure the AssetBundle contains it.");
+                }
+                // Note: KnarrSceneBuilder now runs automatically via HarmonyPatch on ZNetScene.Awake and ZNetView.Awake
             }
         }
 
@@ -42,7 +51,29 @@ namespace Trader20
                 ZRoutedRpc.instance.Register<string, int>("SendLogItemToServer", RPC_SendSaleLogInfoToServer);
                 ZRoutedRpc.instance.Register("DumpAllLoadedItemsReq", RPC_DumpAllLoadedItemsToYamlReq);
                 ZRoutedRpc.instance.Register<bool>("DumpAllLoadedItems", RPC_DumpAllLoadedItemsToYaml);
+                RegisterConsoleCommands();
             }
+        }
+
+        private static void RegisterConsoleCommands()
+        {
+            new Terminal.ConsoleCommand("findknarr", "Locates all Knarr instances and pins them on the map", delegate(Terminal.ConsoleEventArgs args)
+            {
+                ZRoutedRpc.instance.InvokeRoutedRPC("FindKnarrDone", true);
+                args.Context.AddString("Searching for Knarr...");
+            }, isCheat: false, isNetwork: true, onlyServer: false, isSecret: false, allowInDevBuild: false, optionsFetcher: null, alwaysRefreshTabOptions: false, remoteCommand: false, onlyAdmin: true);
+
+            new Terminal.ConsoleCommand("removeknarr", "Removes all Knarr instances from the world", delegate(Terminal.ConsoleEventArgs args)
+            {
+                ZRoutedRpc.instance.InvokeRoutedRPC("RequestRemoveKnarr", true);
+                args.Context.AddString("Requesting Knarr removal...");
+            }, isCheat: false, isNetwork: true, onlyServer: false, isSecret: false, allowInDevBuild: false, optionsFetcher: null, alwaysRefreshTabOptions: false, remoteCommand: false, onlyAdmin: true);
+
+            new Terminal.ConsoleCommand("dumpobjectlist", "Dumps all loaded items to a YAML file in BepInEx/config", delegate(Terminal.ConsoleEventArgs args)
+            {
+                ZRoutedRpc.instance.InvokeRoutedRPC("DumpAllLoadedItemsReq");
+                args.Context.AddString("Requesting item dump...");
+            }, isCheat: false, isNetwork: true, onlyServer: false, isSecret: false, allowInDevBuild: false, optionsFetcher: null, alwaysRefreshTabOptions: false, remoteCommand: false, onlyAdmin: true);
         }
 
         [HarmonyPatch(typeof(Localization), nameof(Localization.SetupLanguage))]
@@ -76,11 +107,14 @@ namespace Trader20
             if (!ZNet.instance.IsServer()) return;
             if (s)
             {
-                var t = 0;
-                ZDOMan.instance.GetAllZDOsWithPrefabIterative("Knarr", zdolist, ref t);
+                zdolist.Clear();
+                int t = 0;
+                while (!ZDOMan.instance.GetAllZDOsWithPrefabIterative("Knarr", zdolist, ref t)) { }
+                t = 0;
+                while (!ZDOMan.instance.GetAllZDOsWithPrefabIterative("Knarr_Refactor", zdolist, ref t)) { }
                 if (zdolist.Count <= 0)
                 {
-                    ZLog.LogError("No instances of Knarr found");
+                    ZLog.LogError("No instances of Knarr or Knarr_Refactor found");
                 }
 
                 foreach (var zdo in zdolist)
@@ -96,61 +130,38 @@ namespace Trader20
 
         private static void RPC_FindKnarrResponse(long uid, bool s)
         {
-            switch (Utilities.GetConnectionState())
+            if (!s)
             {
-                case Utilities.ConnectionState.Server:
-                    if (s)
-                    {
-                        var t = 0;
-                        ZDOMan.instance.GetAllZDOsWithPrefabIterative("Knarr", zdolist, ref t);
-                        foreach (var KP in ZoneSystem.instance.m_locationInstances.Where(KP => KP.Value.m_location.m_prefabName == ZNetScene.instance.GetPrefab("Knarr").name))
-                        {
-                            ZRoutedRpc.instance.InvokeRoutedRPC(uid, "SetKnarrMapPin", KP.Value.m_position);
-                        }
-                        if (zdolist.Count <= 0)
-                        {
-                            ZLog.LogError("No instances of Knarr found marking potential spawn points");
-                        }
-                        foreach (var zdo in zdolist)
-                        {
-                            ZLog.LogWarning("/Spawned Knarr instances at: " + zdo.GetPosition());
-                        }
-                    }
-                    else
-                    {
-                        ZLog.LogError("Non Admin invoking locator command");
-                    }
-                    break;
-                case Utilities.ConnectionState.Client:
-                    break;
-                case Utilities.ConnectionState.Local:
-                    if (s)
-                    {
-                        var t = 0;
-                        ZDOMan.instance.GetAllZDOsWithPrefabIterative("Knarr", zdolist, ref t);
-                        foreach (var KP in ZoneSystem.instance.m_locationInstances.Where(KP => KP.Value.m_location.m_prefabName == ZNetScene.instance.GetPrefab("Knarr").name))
-                        {
-                            ZRoutedRpc.instance.InvokeRoutedRPC(uid, "SetKnarrMapPin", KP.Value.m_position);
-                        }
-                        if (zdolist.Count <= 0)
-                        {
-                            ZLog.LogError("No instances of Knarr found marking potential spawn points");
-                        }
-                        foreach (var zdo in zdolist)
-                        {
-                            ZRoutedRpc.instance.InvokeRoutedRPC(uid, "SetKnarrMapPin", zdo.GetPosition());
-                            ZLog.LogWarning("/Spawned Knarr instances at: " + zdo.GetPosition());
-                        }
-                    }
-                    else
-                    {
-                        ZLog.LogError("Non Admin invoking locator command");
-                    }
-                    break;
-                case Utilities.ConnectionState.Unknown:
-                    break;
-                default:
-                    throw new ArgumentOutOfRangeException();
+                ZLog.LogError("Non Admin invoking locator command");
+                return;
+            }
+
+            var connectionState = Utilities.GetConnectionState();
+            if (connectionState == Utilities.ConnectionState.Client) return;
+
+            zdolist.Clear();
+            int t = 0;
+            string prefabName = KnarrPrefabConfig.GetPrefabName();
+            while (!ZDOMan.instance.GetAllZDOsWithPrefabIterative(prefabName, zdolist, ref t)) { }
+
+            var knarrPrefab = ZNetScene.instance.GetPrefab(prefabName);
+            if (knarrPrefab != null)
+            {
+                foreach (var KP in ZoneSystem.instance.m_locationInstances.Where(KP => KP.Value.m_location.m_prefabName == knarrPrefab.name))
+                {
+                    ZRoutedRpc.instance.InvokeRoutedRPC(uid, "SetKnarrMapPin", KP.Value.m_position);
+                }
+            }
+
+            if (zdolist.Count <= 0)
+            {
+                ZLog.LogWarning("No spawned instances of Knarr found, marking location spawn points only");
+            }
+
+            foreach (var zdo in zdolist)
+            {
+                ZRoutedRpc.instance.InvokeRoutedRPC(uid, "SetKnarrMapPin", zdo.GetPosition());
+                ZLog.LogWarning("Knarr instance at: " + zdo.GetPosition());
             }
         }
 
@@ -317,6 +328,7 @@ namespace Trader20
                     canvas.renderMode = RenderMode.ScreenSpaceOverlay;
                     canvas.overrideSorting = true;
                     canvas.sortingOrder = 1;
+                    canvas.enabled = false; // Start disabled — OdinStore.Show() enables it
                     var scaler = Trader20.CustomTraderScreen.AddComponent<UnityEngine.UI.CanvasScaler>();
                     scaler.uiScaleMode = UnityEngine.UI.CanvasScaler.ScaleMode.ConstantPixelSize;
                     scaler.referencePixelsPerUnit = 50f;
@@ -344,6 +356,37 @@ namespace Trader20
                             {
                                 tabImg.sprite = tabButtonSprite;
                                 tabImg.material = tabButtonMaterial;
+                            }
+                        }
+
+                        // Apply localization to tab button text
+                        var buyTab = tabs.Find("BuyTab");
+                        if (buyTab != null)
+                        {
+                            var buyText = buyTab.GetComponentInChildren<TextMeshProUGUI>();
+                            if (buyText != null)
+                            {
+                                buyText.text = "$BuyPage";
+                                var localize = buyText.gameObject.GetComponent<Localize>();
+                                if (localize == null)
+                                {
+                                    buyText.gameObject.AddComponent<Localize>();
+                                }
+                            }
+                        }
+
+                        var sellTab = tabs.Find("SellTab");
+                        if (sellTab != null)
+                        {
+                            var sellText = sellTab.GetComponentInChildren<TextMeshProUGUI>();
+                            if (sellText != null)
+                            {
+                                sellText.text = "$SellPage";
+                                var localize = sellText.gameObject.GetComponent<Localize>();
+                                if (localize == null)
+                                {
+                                    sellText.gameObject.AddComponent<Localize>();
+                                }
                             }
                         }
                     }
@@ -394,6 +437,16 @@ namespace Trader20
                     // Replace AssetBundle TMP fonts with Valheim's runtime-loaded ones
                     // AssetBundle fonts have atlas textures that aren't GPU-ready on first frame
                     ReplaceFontsWithRuntimeFonts(Trader20.CustomTraderScreen);
+
+                    // Apply Valheim's gold/amber text color to match vanilla UI theme
+                    var valheimGold = new Color(1f, 0.82f, 0.23f); // #FFD13B
+                    foreach (var tmp in Trader20.CustomTraderScreen.GetComponentsInChildren<TextMeshProUGUI>(true))
+                    {
+                        if (tmp.color == Color.black || tmp.color == Color.white)
+                        {
+                            tmp.color = valheimGold;
+                        }
+                    }
                 }
 
                 // Fill CustomTrader store
@@ -469,36 +522,6 @@ namespace Trader20
             }
         }
 
-        [HarmonyPatch(typeof(Terminal), "InputText")]
-        public static class RemoveKnarrCommand
-        {
-            internal static List<ZDO> zdolist = new List<ZDO>();
-
-            [UsedImplicitly]
-            public static bool Prefix(Terminal __instance)
-            {
-                string lower = __instance.m_input.text.ToLower();
-                if (lower.Equals("remove knarr"))
-                {
-                    ZRoutedRpc.instance.InvokeRoutedRPC("RequestRemoveKnarr", true);
-                    return false;
-                }
-
-                if (lower.Equals("find knarr"))
-                {
-                    ZRoutedRpc.instance.InvokeRoutedRPC("FindKnarrDone", true);
-                    return false;
-                }
-
-                if (lower.Equals("dump objectlist"))
-                {
-                    ZRoutedRpc.instance.InvokeRoutedRPC("DumpAllLoadedItemsReq");
-                    return false;
-                }
-
-                return true;
-            }
-        }
 
         private static void ReplaceFontsWithRuntimeFonts(GameObject root)
         {
@@ -517,7 +540,8 @@ namespace Trader20
             {
                 if (tmp.font == null) continue;
                 string fontName = tmp.font.name;
-                if (fontLookup.TryGetValue(fontName, out var runtimeFont) && runtimeFont != tmp.font)
+                if (fontLookup.TryGetValue(fontName, out var runtimeFont) && runtimeFont != tmp.font
+                    && runtimeFont.atlasTexture != null && runtimeFont.material != null)
                 {
                     tmp.font = runtimeFont;
                     replaced++;

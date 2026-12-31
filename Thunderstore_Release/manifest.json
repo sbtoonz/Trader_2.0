@@ -1,10 +1,10 @@
 {
- "name": "KnarrTheTrader",
+  "name": "KnarrTheTrader",
   "author": "sbtoonz",
-  "description": "Knarr, you know Haldors cousin!",
-  "version_number": "0.4.6",
+  "description": "Knarr the Trader - Haldors cousin! Custom trader NPC with server-synced store config. Updated for Valheim 0.221.12 and Unity 6.",
+  "version_number": "1.0.0",
   "website_url": "https://github.com/sbtoonz/Trader_2.0",
   "dependencies": [
-    "denikson-BepInExPack_Valheim-5.4.2101"
+    "denikson-BepInExPack_Valheim-5.4.2333"
   ]
 }

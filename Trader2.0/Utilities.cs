@@ -18,7 +18,7 @@ namespace Trader20
 	    internal static ConnectionState GetConnectionState()
 	    {
 			if (ZNet.instance == null) return ConnectionState.Local;
-		    if (ZNet.instance.IsServer() && ZNet.instance.IsDedicated())
+		    if (ZNet.instance.IsServer() && ZNet.m_openServer)
 		    {
 			    return ConnectionState.Server;
 		    }
@@ -27,7 +27,7 @@ namespace Trader20
 		    {
 			    return ConnectionState.Local;
 		    }
-		    if (!ZNet.instance.IsServer() && !ZNet.instance.IsDedicated())
+		    if (!ZNet.instance.IsServer())
 		    {
 			    return ConnectionState.Client;
 		    }

@@ -10,7 +10,7 @@ using Random = UnityEngine.Random;
 #nullable enable
 public class OdinStore : MonoBehaviour
 {
-    
+
     [Header("Store instance")]
     private static OdinStore? m_instance;
     [SerializeField] private GameObject? m_StorePanel;
@@ -18,7 +18,7 @@ public class OdinStore : MonoBehaviour
     [SerializeField] internal Image? Bkg1;
     [SerializeField] internal Image? Bkg2;
     [SerializeField] internal RectTransform? TabRect;
-    
+
     [Space]
     [Header("Items Panel")]
     [SerializeField] private RectTransform? ListRoot;
@@ -26,7 +26,7 @@ public class OdinStore : MonoBehaviour
     [SerializeField] internal TextMeshProUGUI? SelectedCost_TMP;
     [SerializeField] private TextMeshProUGUI? SelectedItemDescription_TMP;
     [SerializeField] private TextMeshProUGUI? SelectedName_TMP;
-    
+
     [Space]
     [Header("Sell Panel")]
     [SerializeField] private Button? SellButton;
@@ -36,19 +36,19 @@ public class OdinStore : MonoBehaviour
     [SerializeField] internal GameObject? InvCountPanel;
     [SerializeField] internal Image? SellButtonImage;
     [SerializeField] internal bool SellPageActive;
-    
+
     [Space]
     [Header("Buy Panel")]
     [SerializeField] private Button? BuyButton;
     [SerializeField] internal Image? BuyButtonImage;
     [SerializeField] internal Image? Coins;
     [SerializeField] internal bool BuyPageActive = true;
-    
+
     [Space]
     [Header("Elements")]
     [SerializeField] private GameObject? ElementGO;
-    
-    
+
+
     [Space]
     [Header("Repair Tab")]
     [SerializeField] internal RectTransform? RepairRect;
@@ -57,16 +57,16 @@ public class OdinStore : MonoBehaviour
     [SerializeField] internal Image? repairHammerImage;
 
 
-    
+
     //StoreInventoryListing
-    internal Dictionary<ItemDrop, KeyValuePair<int, int>> _storeInventory = new Dictionary<ItemDrop, KeyValuePair<int,int>>();
+    internal Dictionary<ItemDrop, KeyValuePair<int, int>> _storeInventory = new Dictionary<ItemDrop, KeyValuePair<int, int>>();
     private List<ItemDrop.ItemData> m_tempItems = new List<ItemDrop.ItemData>();
     public static OdinStore instance => m_instance;
     internal static ElementFormat tempElement;
     internal static Material litpanel;
     internal List<GameObject> CurrentStoreList = new List<GameObject>();
     internal List<ElementFormat> _elements = new List<ElementFormat>();
-    private void Awake() 
+    private void Awake()
     {
         m_instance = this;
         m_StorePanel.SetActive(false);
@@ -83,7 +83,7 @@ public class OdinStore : MonoBehaviour
     }
     public void OnBuyItem()
     {
-        
+
     }
 
     private void OnGUI()
@@ -105,7 +105,7 @@ public class OdinStore : MonoBehaviour
         }
     }
 
-    private void  ClearStore()
+    private void ClearStore()
     {
         if (CurrentStoreList.Count != _storeInventory.Count)
         {
@@ -113,10 +113,10 @@ public class OdinStore : MonoBehaviour
             {
                 Destroy(GO);
             }
-            
+
             CurrentStoreList.Clear();
             ReadItems();
-            
+
         }
     }
 
@@ -140,20 +140,20 @@ public class OdinStore : MonoBehaviour
         name.gameObject.AddComponent<Localize>();
 
         newElement.Element.transform.Find("price").GetComponent<TMP_Text>().text = cost.ToString();
-        
+
         var elementthing = Instantiate(newElement.Element, ListRoot.transform, false);
-        elementthing.GetComponent<Button>().onClick.AddListener(delegate { UpdateGenDescription(newElement); });;
+        elementthing.GetComponent<Button>().onClick.AddListener(delegate { UpdateGenDescription(newElement); }); ;
         newElement.Element.transform.SetSiblingIndex(ListRoot.transform.GetSiblingIndex() - 1);
         _elements.Add(newElement);
         CurrentStoreList.Add(elementthing);
     }
 
-    private void  ReadItems()
+    private void ReadItems()
     {
         foreach (var itemData in _storeInventory)
         {
             //need to add some type of second level logic here to think about if items exist do not repopulate.....
-            AddItemToDisplayList(itemData.Key,1, itemData.Value.Key);
+            AddItemToDisplayList(itemData.Key, 1, itemData.Value.Key);
         }
     }
 
@@ -170,7 +170,7 @@ public class OdinStore : MonoBehaviour
             transform1.position + transform1.forward * 2f + Vector3.up + vector,
             Quaternion.identity).GetComponent(typeof(ItemDrop));
         if (itemDrop == null || itemDrop.m_itemData == null) return;
-        
+
         itemDrop.m_itemData.m_stack = _storeInventory.ElementAt(i).Value.Value;
         itemDrop.m_itemData.m_durability = itemDrop.m_itemData.GetMaxDurability();
 
@@ -184,7 +184,7 @@ public class OdinStore : MonoBehaviour
     /// <param name="price"></param>
     public void AddItemToDict(ItemDrop itemDrop, int price, int stack)
     {
-        _storeInventory.Add(itemDrop, new KeyValuePair<int, int>(price, stack) );
+        _storeInventory.Add(itemDrop, new KeyValuePair<int, int>(price, stack));
     }
 
     /// <summary>
@@ -224,7 +224,7 @@ public class OdinStore : MonoBehaviour
 
     public void UpdateCoins()
     {
-        
+
         // var inv = Player.m_localPlayer.m_inventory;
         //
         // foreach (var inventory in inv.m_inventory)
@@ -238,13 +238,13 @@ public class OdinStore : MonoBehaviour
     public void BuyButtonAction()
     {
         var i = FindIndex(tempElement._drop);
-        if(CanBuy(i))
+        if (CanBuy(i))
         {
             SellItem(i);
             NewTrader.instance.OnSold();
         }
     }
-    
+
     public async void FillPlayerItemListVoid()
     {
         await FillPlayerSaleList();
@@ -262,8 +262,8 @@ public class OdinStore : MonoBehaviour
     public void SelectKnarrFirstItemForDisplay()
     {
     }
-    
-    
+
+
     public void SelectPlayerFirstItemForDisplay()
     {
 
@@ -271,7 +271,7 @@ public class OdinStore : MonoBehaviour
 
     public void DisableGenDescription()
     {
-        
+
     }
     public void ShowInvCount()
     {
@@ -299,7 +299,7 @@ public class OdinStore : MonoBehaviour
         {
             playerbank -= cost;
             //Todo: Fix the trader taking coins for your stuff 
-           
+
             return true;
         }
 
@@ -325,25 +325,12 @@ public class OdinStore : MonoBehaviour
 
     public void Show()
     {
-        if (m_StorePanel == null)
-        {
-            Debug.LogError("[OdinStore] m_StorePanel is NULL! Cannot show UI. Check prefab assignment.");
-            return;
-        }
-
-        Debug.Log($"[OdinStore] Showing store panel. Current inventory count: {_storeInventory.Count}");
         m_StorePanel.SetActive(true);
         ClearStore();
-
-        if(_elements.Count >=1)
+        if (_elements.Count >= 1)
         {
             UpdateGenDescription(_elements[0]);
         }
-        else
-        {
-            Debug.LogWarning("[OdinStore] No elements to display. Store is empty!");
-        }
-
         UpdateCoins();
     }
 

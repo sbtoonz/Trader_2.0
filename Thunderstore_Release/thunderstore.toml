@@ -4,12 +4,12 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "sbtoonz"
 name = "KnarrTheTrader"
-versionNumber = "0.4.5"
-description = "Knarr, you know Haldors cousin!"
+versionNumber = "1.0.0"
+description = "Knarr the Trader - Haldors cousin! Custom trader NPC with server-synced store config. Updated for Valheim 0.221.12 and Unity 6."
 websiteUrl = "https://github.com/sbtoonz/Trader_2.0"
 containsNsfwContent = false
 [package.dependencies]
-denikson-BepInExPack_Valheim = "5.4.2102"
+denikson-BepInExPack_Valheim = "5.4.2333"
 
 
 [build]

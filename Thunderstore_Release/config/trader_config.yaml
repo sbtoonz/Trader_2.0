@@ -1,0 +1,20 @@
+Wood:
+  cost: 10
+  stack: 10
+  inventory count: 147
+  purchase price: 5
+LeatherScraps:
+  cost: 10
+  stack: 5
+  inventory count: 50
+  purchase price: 50
+FineWood:
+  cost: 5
+  stack: 10
+  inventory count: 150
+  purchase price: 10
+Stone:
+  cost: 5
+  stack: 10
+  inventory count: 150
+  purchase price: 10

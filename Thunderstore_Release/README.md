@@ -233,3 +233,15 @@ where you see PrefabName you need to put the prefab the trader should sell. Yes 
 ### V0.5.1
 * Hildir compat update
 
+### V1.0.0
+* Full rebuild for Valheim 0.221.12 (Unity 6)
+* Requires BepInExPack Valheim 5.4.2333
+* Fixed AssetBundle loading crashes (type filtering for non-GameObject assets)
+* Fixed duplicate prefab key errors on world load
+* Fixed NullReferenceException spam in NewTrader.LateUpdate
+* Rebuilt shader replacement system with fallback chain and debug logging
+* Updated config sync for BepInEx 5.4.21+ (ConfigDescription.Tags API change)
+* UI store panel now correctly shows/hides without deactivating the entire prefab
+* GUIShaderSwapper properly populates all UI elements for litpanel material
+* All text components converted to TextMeshPro
+

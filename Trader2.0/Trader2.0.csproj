@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net48</TargetFramework>
@@ -10,6 +10,23 @@
     <NoWarn>1591</NoWarn>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Configurations>Debug;Release</Configurations>
+  </PropertyGroup>
+
+  <!-- Debug Configuration: Uses Knarr_Refactor -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <DefineConstants>DEBUG;TRACE;USE_KNARR_REFACTOR</DefineConstants>
+    <DebugType>full</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+
+  <!-- Release Configuration: Uses Knarr_Refactor -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DefineConstants>TRACE;USE_KNARR_REFACTOR</DefineConstants>
+    <DebugType>portable</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
   </PropertyGroup>
 
   <!-- Game path resolution -->
@@ -42,6 +59,21 @@
     <Reference Include="assembly_guiutils" Publicize="true">
       <HintPath>$(ManagedDir)\assembly_guiutils.dll</HintPath>
       <Private>false</Private>
+    </Reference>
+    <Reference Include="ConfigSyncAPI">
+      <HintPath>..\..\ConfigSyncAPI\bin\Release\net48\ConfigSyncAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\Sirenix.OdinInspector.Attributes.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Serialization.Config">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.Config.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\Sirenix.Utilities.dll</HintPath>
     </Reference>
     <Reference Include="Splatform">
       <HintPath>$(ManagedDir)\Splatform.dll</HintPath>
@@ -101,9 +133,31 @@
       <HintPath>$(ManagedDir)\UnityEngine.InputLegacyModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(ManagedDir)\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="Unity.TextMeshPro">
       <HintPath>$(ManagedDir)\Unity.TextMeshPro.dll</HintPath>
       <Private>false</Private>
+    </Reference>
+
+    <!-- Sirenix Odin Inspector (runtime components) -->
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\Sirenix.OdinInspector.Attributes.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\NoEditor\Sirenix.Serialization.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Sirenix.Serialization.Config">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.Config.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>..\Unity6 Project\Assets\Plugins\Sirenix\Assemblies\NoEditor\Sirenix.Utilities.dll</HintPath>
+      <Private>true</Private>
     </Reference>
 
   </ItemGroup>
@@ -126,10 +180,17 @@
   <ItemGroup>
     <Compile Include="..\Unity6 Project\Assets\Scripts\DragHandler.cs" Link="MonoScripts\DragHandler.cs" />
     <Compile Include="..\Unity6 Project\Assets\Scripts\ElementScript.cs" Link="MonoScripts\ElementScript.cs" />
+    <Compile Include="..\Unity6 Project\Assets\Scripts\Knarr.cs">
+      <Link>MonoScripts\Knarr.cs</Link>
+    </Compile>
+    <Compile Include="..\Unity6 Project\Assets\Scripts\KnarrBuildConfig.cs">
+      <Link>MonoScripts\KnarrBuildConfig.cs</Link>
+    </Compile>
     <Compile Include="..\Unity6 Project\Assets\Scripts\LitPanelizer.cs" Link="MonoScripts\LitPanelizer.cs" />
     <Compile Include="..\Unity6 Project\Assets\Scripts\MaterialReplacer.cs" Link="MonoScripts\MaterialReplacer.cs" />
     <Compile Include="..\Unity6 Project\Assets\Scripts\PlayerBaseMaker.cs" Link="MonoScripts\PlayerBaseMaker.cs" />
     <Compile Include="..\Unity6 Project\Assets\Scripts\ShaderReplacerNew.cs" Link="MonoScripts\ShaderReplacerNew.cs" />
+    <Compile Include="..\Unity6 Project\Assets\Scripts\HeadRotationLimiter.cs" Link="MonoScripts\HeadRotationLimiter.cs" />
   </ItemGroup>
 
   <!-- Embed asset bundle -->
@@ -137,6 +198,11 @@
     <EmbeddedResource Include="..\Unity6 Project\Assets\AssetBundles\traderbundle">
       <Link>Assets\traderbundle</Link>
     </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\Unity6 Project\Assets\Scripts\HeadRotationLimiter.cs.meta">
+      <Link>MonoScripts\HeadRotationLimiter.cs.meta</Link>
+    </Content>
   </ItemGroup>
 
 </Project>

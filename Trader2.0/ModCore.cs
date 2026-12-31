@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using BepInEx;
@@ -77,7 +78,7 @@ namespace Trader20
             {
                 File.Create(Paths.ConfigPath + Path.DirectorySeparatorChar + "trader_config.yaml").Close();
             }
-            ReadYamlConfigFile(null!, null!);
+            ReadYamlConfigFile();
             TraderConfig.ValueChanged += OnValChangUpdateStore;
 
             CurrencyPrefabName = config("General", "Config Prefab Name", "Coins",
@@ -112,8 +113,7 @@ namespace Trader20
             ConfigShowTabs = config("General", "Show the Buy/Sell tabs", true, "This is the setting to enable/disable the selling interface");
             ConfigShowRepair = config("General", "Show the Repair Icon", true, "This is the setting to enable/disable showing of the repair icon");
             KnarrPlaySound = config("General", "Should Knarr play his audio?", true, "This is the setting to enable/disable the audio playback when walking up to knarr");
-            
-            
+
             SetupWatcher();
 
             if (LOGStoreSales.Value)
@@ -127,64 +127,95 @@ namespace Trader20
         }
         private static void OnValChangUpdateStore()
         {
-            if (!ObjectDB.instance || ObjectDB.instance.m_items.Count <= 0 || ObjectDB.instance.GetItemPrefab("Wood") == null) return;
-            OdinStore.instance!.DumpDict();
+            if (!ObjectDB.instance || ObjectDB.instance.m_items.Count <= 0 || ObjectDB.instance.GetItemPrefab("Wood") == null)
+            {
+                knarrlogger.LogWarning("[Trader] ValueChanged fired but ObjectDB not ready yet — store will populate on first open.");
+                return;
+            }
+
+            if (OdinStore.instance == null)
+            {
+                knarrlogger.LogInfo("[Trader] ValueChanged fired but OdinStore not instantiated yet — will populate on StoreGui.Awake.");
+                return;
+            }
+
+            knarrlogger.LogInfo($"[Trader] Refreshing store inventory from config ({TraderConfig.Value.Count} entries)...");
+            OdinStore.instance.DumpDict();
             foreach (var variable in TraderConfig.Value)
             {
                 var drop = ObjectDB.instance.GetItemPrefab(variable.Key);
-                ItemDrop id = null;
-                if(drop)
+                if (drop)
                 {
-                    id = drop.GetComponent<ItemDrop>();
-                    if(id == null)
+                    var id = drop.GetComponent<ItemDrop>();
+                    if (id == null)
                     {
-                        Trader20.knarrlogger.LogError("Failed to load ItemDrop for trader's item: " + variable.Key);
+                        knarrlogger.LogError("Failed to load ItemDrop for trader's item: " + variable.Key);
                         continue;
                     }
                     OdinStore.instance.AddItemToDict(id, variable.Value.ItemCostInt,
                         variable.Value.ItemCount, variable.Value.Invcount);
                 }
-
-                if (!drop)
+                else
                 {
                     knarrlogger.LogError("Failed to load trader's item: " + variable.Key);
-                    knarrlogger.LogError("Please Check your Prefab name "+ variable.Key);
-                   
+                    knarrlogger.LogError("Please Check your Prefab name " + variable.Key);
                 }
             }
-            //if you are the server shoot the YML file to the client if you are the client write the  YML to local storage?
-            if (OdinStore.instance != null)
-            {
-                OdinStore.instance.ClearStore();
-            }
-            
+
+            OdinStore.instance.ClearStore();
+            knarrlogger.LogInfo($"[Trader] Store refreshed. {OdinStore.instance._storeInventory.Count} items loaded.");
         }
+        private static DateTime _lastYamlRead = DateTime.MinValue;
+
         private void SetupWatcher()
         {
             FileSystemWatcher watcher = new(Paths.ConfigPath, "trader_config.yaml");
-            watcher.Changed += ReadYamlConfigFile;
-            watcher.Created += ReadYamlConfigFile;
-            watcher.Renamed += ReadYamlConfigFile;
+            watcher.Changed += OnYamlFileEvent;
+            watcher.Created += OnYamlFileEvent;
+            watcher.Renamed += OnYamlFileEvent;
             watcher.IncludeSubdirectories = true;
             watcher.SynchronizingObject = ThreadingHelper.SynchronizingObject;
             watcher.EnableRaisingEvents = true;
         }
 
-        private void ReadYamlConfigFile(object sender, FileSystemEventArgs e)
+        private void OnYamlFileEvent(object sender, FileSystemEventArgs e)
         {
+            if ((DateTime.Now - _lastYamlRead).TotalMilliseconds < 500) return;
+            _lastYamlRead = DateTime.Now;
+            ReadYamlConfigFile();
+        }
+
+        private void ReadYamlConfigFile()
+        {
+            if (!configSync.IsSourceOfTruth)
+            {
+                knarrlogger.LogInfo("[Trader] YAML file changed but we are not source of truth (client) — ignoring local file, server config is authoritative.");
+                return;
+            }
+
             try
             {
-                var file = File.OpenText(Paths.ConfigPath + Path.DirectorySeparatorChar +"trader_config.yaml");
-                entry_ = YMLParser.ReadSerializedData(file.ReadToEnd());
-                file.Close();
+                var yamlPath = Paths.ConfigPath + Path.DirectorySeparatorChar + "trader_config.yaml";
+                var content = File.ReadAllText(yamlPath);
+                if (string.IsNullOrWhiteSpace(content))
+                {
+                    knarrlogger.LogWarning("[Trader] trader_config.yaml is empty — skipping update.");
+                    return;
+                }
+                entry_ = YMLParser.ReadSerializedData(content);
+                knarrlogger.LogInfo($"[Trader] YAML reloaded: {entry_.Count} items parsed. Broadcasting to all clients...");
                 TraderConfig.AssignLocalValue(entry_);
             }
-            catch
+            catch (Exception ex)
             {
-                knarrlogger.LogError("There was an issue loading your trader_config.yaml");
-                knarrlogger.LogError($"Please check your config entries for spelling and format!");
+                knarrlogger.LogError("[Trader] Failed to reload trader_config.yaml: " + ex.Message);
+                knarrlogger.LogError("Please check your config entries for spelling and format!");
             }
-            
+        }
+
+        private void ReadYamlConfigFile(object sender, FileSystemEventArgs e)
+        {
+            OnYamlFileEvent(sender, e);
         }
         internal void SaveConfig()
         {

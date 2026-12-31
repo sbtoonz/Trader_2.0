@@ -95,24 +95,68 @@ public class OdinStore : MonoBehaviour
 
     //gamepad
     internal int currentIdx = 0;
-    
+
+    //canvas reference for HUD toggling
+    private Canvas _parentCanvas;
+    private static TMP_FontAsset _norseFont;
+
     //split dialog
     internal bool iscurrentlysplitting = false;
     private void Awake()
     {
         _playerSellElements = new List<ElementFormat>();
         m_instance = this;
+
+        // Canvas is added by Patches.cs AFTER this Awake runs, so don't search here.
+        // It will be resolved lazily in Show() from Trader20.CustomTraderScreen.
+        _parentCanvas = null;
+
         // m_StorePanel may point to root (serialization issue) — force it to "Store" child
         var storeChild = transform.Find("Store");
         if (storeChild != null)
         {
             m_StorePanel = storeChild.gameObject;
+            Trader20.Trader20.knarrlogger.LogInfo($"[OdinStore] Awake: Found Store child, set m_StorePanel={m_StorePanel.name}");
         }
-        var rect = m_StorePanel!.transform as RectTransform;
-        rect!.anchoredPosition = Trader20.Trader20.StoreScreenPos!.Value;
+        else
+        {
+            Trader20.Trader20.knarrlogger.LogWarning("[OdinStore] Awake: Store child NOT FOUND! m_StorePanel might be incorrect.");
+        }
+
+        if (m_StorePanel != null)
+        {
+            var rect = m_StorePanel.transform as RectTransform;
+            if (rect != null)
+            {
+                rect.anchoredPosition = Trader20.Trader20.StoreScreenPos!.Value;
+                Trader20.Trader20.knarrlogger.LogInfo($"[OdinStore] Set Store panel position to {Trader20.Trader20.StoreScreenPos.Value}");
+            }
+        }
+
         StoreTitle_TMP!.SetText("Knarr's Shop");
         CreateAndFillElementPool();
-        m_StorePanel!.SetActive(false);
+        ApplyNorseFont();
+        if (m_StorePanel != null)
+            m_StorePanel.SetActive(false);
+    }
+
+    private void ApplyNorseFont()
+    {
+        if (_norseFont == null)
+        {
+            foreach (var f in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
+            {
+                if (f.name == "Norsebold SDF")
+                {
+                    _norseFont = f;
+                    break;
+                }
+            }
+        }
+        if (_norseFont == null) return;
+
+        foreach (var tmp in GetComponentsInChildren<TextMeshProUGUI>(true))
+            tmp.font = _norseFont;
     }
 
     private void Start()
@@ -131,16 +175,18 @@ public class OdinStore : MonoBehaviour
     private void Update()
     {
         if (!IsActive()) return;
-        if (IsActive())
-        {
+
+        // Tell Valheim a store GUI is active — this keeps cursor unlocked
+        if (StoreGui.instance != null)
             StoreGui.instance.m_hiddenFrames = 0;
-        }
         
         if (Player.m_localPlayer is not Player player)
         {
             return;
         }
-        if (Vector3.Distance(NewTrader.instance!.transform.position, player.transform.position) > 15)
+        Transform traderPos = NewTrader.instance != null ? NewTrader.instance.transform
+                            : Knarr.instance != null ? Knarr.instance.transform : null;
+        if (traderPos != null && Vector3.Distance(traderPos.position, player.transform.position) > 15)
         {
             Hide();
         }
@@ -149,7 +195,7 @@ public class OdinStore : MonoBehaviour
             ZInput.ResetButtonStatus("JoyButtonB");
             Hide();
         }
-        if (InventoryGui.IsVisible() || Minimap.IsOpen())
+        if (Minimap.IsOpen())
         {
             Hide();
         }
@@ -223,9 +269,9 @@ public class OdinStore : MonoBehaviour
     }
 
 
-    private bool IsActive()
+    public bool IsActive()
     {
-        return m_StorePanel!.activeSelf;
+        return m_StorePanel != null && m_StorePanel.activeSelf;
     }
     internal void  ClearStore()
     {
@@ -474,7 +520,6 @@ public class OdinStore : MonoBehaviour
     {
         try
         {
-            Debug.Log($"[OdinStore] ReadStoreItems called. _knarSellElements={_knarSellElements.Count}, _storeInventory={_storeInventory.Count}, ConnectionState={Utilities.GetConnectionState()}");
             if (_knarSellElements.Count >= 1)
             {
                 _knarSellElements.Clear();
@@ -482,7 +527,6 @@ public class OdinStore : MonoBehaviour
             if(_storeInventory.Count <=0 )return;
             foreach (var itemData in _storeInventory)
             {
-                Debug.Log($"[OdinStore] Processing item: {itemData.Key?.name}, InvCount={itemData.Value?.InvCount}, OnlySellKnown={Trader20.Trader20.OnlySellKnownItems?.Value}");
                 if (Trader20.Trader20.OnlySellKnownItems is { Value: true })
                 {
                     if(itemData.Value.InvCount == 0) continue;
@@ -527,7 +571,7 @@ public class OdinStore : MonoBehaviour
         int variant = itemDrop.m_itemData.m_variant;
         itemDrop.m_itemData.m_dropPrefab = ObjectDB.instance.GetItemPrefab(itemDrop.gameObject.name);
         itemDrop.m_itemData.m_durability = itemDrop.m_itemData.GetMaxDurability();
-        if (inv.AddItem(itemDrop.name, stack, quality, variant, 0L, "") != null)
+        if (inv.AddItem(itemDrop.name, stack, quality, variant, 0L, "", false) != null)
         {
             Player.m_localPlayer.ShowPickupMessage(itemDrop.m_itemData, stack);
             Gogan.LogEvent("Game", "BoughtItem", itemDrop.m_itemData.m_dropPrefab.name, 0L);
@@ -809,8 +853,11 @@ public class OdinStore : MonoBehaviour
             int i = FindIndex(tempElement.ItemObject.GetComponent<ItemDrop>()!);
             if (!CanBuy(i)) return;
             SellItem(i);
-            NewTrader.instance!.OnSold();
-            UpdateCoins(); 
+            if (NewTrader.instance != null)
+                NewTrader.instance.OnSold();
+            else if (Knarr.instance != null)
+                Knarr.instance.OnSold();
+            UpdateCoins();
         }
         catch (Exception e)
         {
@@ -898,7 +945,12 @@ public class OdinStore : MonoBehaviour
     /// </summary>
     public void Hide()
     {
-        m_StorePanel!.SetActive(false);
+        if (m_StorePanel != null) m_StorePanel.SetActive(false);
+        if (_parentCanvas != null) _parentCanvas.enabled = false;
+
+        // Re-lock cursor for gameplay
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     /// <summary>
@@ -911,7 +963,35 @@ public class OdinStore : MonoBehaviour
             Trader20.Trader20.knarrlogger.LogWarning("Store is empty not showing UI");
             return;
         }
-        m_StorePanel!.SetActive(true);
+
+        if (_parentCanvas == null && Trader20.Trader20.CustomTraderScreen != null)
+        {
+            _parentCanvas = Trader20.Trader20.CustomTraderScreen.GetComponent<Canvas>();
+        }
+
+        if (_parentCanvas != null)
+        {
+            _parentCanvas.enabled = true;
+        }
+        else
+        {
+            Trader20.Trader20.knarrlogger.LogWarning("[OdinStore] _parentCanvas is NULL! Cannot enable canvas.");
+        }
+
+        if (m_StorePanel != null)
+        {
+            m_StorePanel.SetActive(true);
+        }
+        else
+        {
+            Trader20.Trader20.knarrlogger.LogError("[OdinStore] m_StorePanel is NULL! Cannot show store.");
+            return;
+        }
+
+        // Unlock cursor for UI interaction
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
         ClearStore();
         if(_knarSellElements.Count >=1)
         {
@@ -927,6 +1007,7 @@ public class OdinStore : MonoBehaviour
             }
         }
         UpdateCoins();
+        Canvas.ForceUpdateCanvases();
     }
 
     /// <summary>
@@ -1087,15 +1168,16 @@ public class OdinStore : MonoBehaviour
             if (Player.m_localPlayer.GetInventory().RemoveItem(sellableItem))
             {
                 Player.m_localPlayer.GetInventory().AddItem(
-                    CurrentCurrency().name, 
-                    stack, 
-                    CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_quality, 
-                    CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_variant, 
-                    0L, 
-                    "");
-        
+                    CurrentCurrency().name,
+                    stack,
+                    CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_quality,
+                    CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_variant,
+                    0L,
+                    "",
+                    false);
+
                 string text = "";
-                text = ((sellableItem.m_stack <= 1) ? sellableItem.m_shared.m_name : (sellableItem.m_stack + "x" + sellableItem.m_shared.m_name)); 
+                text = ((sellableItem.m_stack <= 1) ? sellableItem.m_shared.m_name : (sellableItem.m_stack + "x" + sellableItem.m_shared.m_name));
                 Player.m_localPlayer.Message(MessageHud.MessageType.TopLeft, Localization.instance.Localize("$msg_sold", text, stack.ToString()), stack, sellableItem.m_shared.m_icons[0]);
                 Gogan.LogEvent("Game", "SoldItem", text, 0L);
                 //Check for existing entry
@@ -1178,10 +1260,13 @@ public class OdinStore : MonoBehaviour
             }
         }
         UpdateCoins();
-        
+        if (NewTrader.instance != null)
+            NewTrader.instance.OnBought();
+        else if (Knarr.instance != null)
+            Knarr.instance.OnBought();
     }
 
-    
+
     private int ReturnYMLPlayerPurchaseValue(string s)
     {
         StreamReader file;
@@ -1332,7 +1417,7 @@ public class OdinStore : MonoBehaviour
     [UsedImplicitly]
     internal void BuildKnarrSplitDialog()
     {
-        splitDiagGO = Instantiate(gui!.m_splitPanel.gameObject, transform, false);
+        splitDiagGO = Instantiate(gui!.m_splitDialog.gameObject, transform, false);
         m_splitPanel = splitDiagGO.transform;
         m_splitIcon = splitDiagGO.transform.Find("win_bkg/Icon_bkg/Icon").gameObject.GetComponent<Image>();
         m_splitSlider = splitDiagGO.GetComponentInChildren<Slider>();
@@ -1424,12 +1509,13 @@ public class OdinStore : MonoBehaviour
         Player.m_localPlayer.GetInventory().RemoveItem(m_splitItem, (int)m_splitSlider.value);
         
         Player.m_localPlayer.GetInventory().AddItem(
-            CurrentCurrency().name, 
-            stack, 
-            CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_quality, 
-            CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_variant, 
-            0L, 
-            "");
+            CurrentCurrency().name,
+            stack,
+            CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_quality,
+            CurrentCurrency().GetComponent<ItemDrop>().m_itemData.m_variant,
+            0L,
+            "",
+            false);
 
         string text = "";
         text = ((m_splitItem.m_stack <= 1) ? m_splitItem.m_shared.m_name : (m_splitItem.m_stack + "x" + m_splitItem.m_shared.m_name)); 

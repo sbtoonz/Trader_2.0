@@ -1,0 +1,3701 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &282053415447069222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 607160615030455737}
+  m_Layer: 0
+  m_Name: troll_legm_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &607160615030455737
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282053415447069222}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.15835807, y: 0.0040283743, z: 0.01696803, w: 0.98722774}
+  m_LocalPosition: {x: -0.024021886, y: 0.032445945, z: -0.44626495}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8669320743762961741}
+  m_Father: {fileID: 5575673778480620371}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &285392202727820372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5419375782495068764}
+  m_Layer: 0
+  m_Name: troll_indexr_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5419375782495068764
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 285392202727820372}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.21257864, y: 0.41323176, z: -0.01979541, w: 0.8852446}
+  m_LocalPosition: {x: 0.24306752, y: -0.14556853, z: -0.17021132}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4520970501605853438}
+  m_Father: {fileID: 6889026351113849543}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &594899400084770399
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1331107069364056238}
+  m_Layer: 0
+  m_Name: troll_breast_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1331107069364056238
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 594899400084770399}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000061041435, y: 0.00009155178, z: -0.0000610495, w: 1}
+  m_LocalPosition: {x: -0.29689223, y: -0.28870806, z: -0.22310692}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3982245154504666158}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &699410756129465229
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2687452941207088607}
+  m_Layer: 0
+  m_Name: troll_tabardr_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2687452941207088607
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699410756129465229}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.034089103, y: 0.08868668, z: -0.007019242, w: 0.99545133}
+  m_LocalPosition: {x: 0.0017717994, y: 0.009551936, z: -0.10121882}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5309019844578179818}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &961923620182844562
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6346406701052976415}
+  - component: {fileID: 961923620182844563}
+  - component: {fileID: 961923620182844564}
+  m_Layer: 0
+  m_Name: troll_head
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6346406701052976415
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961923620182844562}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.028788673, y: -0.01985505, z: -0.26759785, w: 0.9628958}
+  m_LocalPosition: {x: -0.0000000020580364, y: -0.029850092, z: -0.0049853544}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4642014629452452225}
+  m_Father: {fileID: 3758775021464131648}
+  m_LocalEulerAnglesHint: {x: -3.788, y: -1.311, z: -31.019}
+--- !u!114 &961923620182844563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961923620182844562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2147295275, guid: 5707493a23124e94e991e0184a3966d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_bodyWeight: 1
+  m_headWeight: 1
+  m_eyesWeight: 1
+  m_smoothTime: 0.3
+--- !u!114 &961923620182844564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961923620182844562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f634481f722ec59419377c263b1c4ebd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxAngle: 90
+  bodyRotationSpeed: 30
+  rotationThreshold: 0.8
+--- !u!1 &1150085775510233581
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4520970501605853438}
+  m_Layer: 0
+  m_Name: troll_indexr_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4520970501605853438
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1150085775510233581}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.016578557, y: 0.323472, z: 0.046336137, w: 0.9449572}
+  m_LocalPosition: {x: 0.009350786, y: -0.020738631, z: -0.08632477}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5419375782495068764}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1171808956482557436
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2385095409628434305}
+  m_Layer: 0
+  m_Name: troll_ringr_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2385095409628434305
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1171808956482557436}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.028867345, y: 0.2882628, z: 0.1603286, w: 0.9435921}
+  m_LocalPosition: {x: 0.2497832, y: 0.033572298, z: -0.18019035}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 873831718134546963}
+  m_Father: {fileID: 6889026351113849543}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1304827013577188278
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7171984174067354621}
+  m_Layer: 0
+  m_Name: troll_root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7171984174067354621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304827013577188278}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00006103704, y: 0.00006103704, z: -0.00006103704, w: 1}
+  m_LocalPosition: {x: -0.007291992, y: -0.036387634, z: 1.0132958}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6206119961604863459}
+  - {fileID: 6154552118529760150}
+  m_Father: {fileID: 342655848493128062}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1442285641755245648
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1743859742550144497}
+  m_Layer: 0
+  m_Name: troll_body_beltu
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1743859742550144497
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442285641755245648}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.023779072, y: -0.00036944207, z: -0.020054009}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4471357031767099557}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1499748139548091691
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3758775021464131648}
+  m_Layer: 0
+  m_Name: troll_neck_03
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3758775021464131648
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1499748139548091691}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0002930497, y: -0.04545619, z: -0.009604065}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6346406701052976415}
+  m_Father: {fileID: 7169205678479175963}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1519121130905713887
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1922358319500086400}
+  - component: {fileID: 7060859663547426000}
+  - component: {fileID: 4633865944969096643}
+  - component: {fileID: 2144933385588188226}
+  - component: {fileID: 2587651869374069044}
+  - component: {fileID: 8304053873553713425}
+  - component: {fileID: 4188005534137611702}
+  m_Layer: 0
+  m_Name: Knarr_Refactor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1922358319500086400
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.65969914, z: -0, w: -0.7515298}
+  m_LocalPosition: {x: -0.33960056, y: 0, z: -4.469818}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2450128003687600707}
+  - {fileID: 2120751015461235051}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 277.44598, z: 0}
+--- !u!136 &7060859663547426000
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 2.38
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.16, z: 0}
+--- !u!114 &4633865944969096643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f29c8340f2b42184ca6853b29ef5855f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 5248099147093257264, guid: 70a21485dd1d0344c8860c39def18570, type: 3}
+    - {fileID: 5248099147093257264, guid: 0d3e5186efe62af4e89260d256d2a4e7, type: 3}
+    - {fileID: 7234588427659894939, guid: b7c585350f5736f4ba5f30bfd414fadb, type: 3}
+    - {fileID: 7234588427659894939, guid: 1199234a07984174b878f9b754736afa, type: 3}
+    - {fileID: 7234588427659894939, guid: 4ad26a6471059274caf81f7bd0205f78, type: 3}
+    - {fileID: 7234588427659894939, guid: 6d306683a31f19c4da59d117283d2a97, type: 3}
+    - {fileID: 7234588427659894939, guid: 18b1a1ea4a3332c46b024a7908cbda54, type: 3}
+    - {fileID: 7234588427659894939, guid: da39deb96cf14a04288c20eaeb3d5d96, type: 3}
+    - {fileID: 7234588427659894939, guid: 5944b259581c3344a84e9381765106fd, type: 3}
+    - {fileID: 7234588427659894939, guid: 6299f3ec46231cb4cb6f0f8b7fcdadd4, type: 3}
+    - {fileID: 7234588427659894939, guid: cb22d59bc9db00b469af2f788dddada7, type: 3}
+    - {fileID: 7234588427659894939, guid: 233d1089491622f4d9a1f4c28c06e66b, type: 3}
+    - {fileID: 7234588427659894939, guid: f9497d5eb516bea4eaa543e98e85896e, type: 3}
+    - {fileID: 6946930413201479865}
+    - {fileID: 2144933385588188226}
+    - {fileID: 8304053873553713425}
+    - {fileID: 5494880942761007943, guid: 3bf1ea413417e5e45a3773756a1d6d93, type: 3}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: m_name
+      Entry: 1
+      Data: Knarr
+    - Name: m_standRange
+      Entry: 4
+      Data: 15
+    - Name: m_greetRange
+      Entry: 4
+      Data: 5
+    - Name: m_byeRange
+      Entry: 4
+      Data: 7.5
+    - Name: m_hideDialogDelay
+      Entry: 4
+      Data: 5
+    - Name: m_randomTalkInterval
+      Entry: 4
+      Data: 240
+    - Name: m_randomTalk
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: You've probably met my cousin
+    - Name: 
+      Entry: 1
+      Data: Have you seen Haldor around?
+    - Name: 
+      Entry: 1
+      Data: You waste most of your money by spending it.
+    - Name: 
+      Entry: 1
+      Data: "Another Viking, I wonder what you\u2019ll want? More weapons? Fine..."
+    - Name: 
+      Entry: 1
+      Data: Shop smart, shop Knarr
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomTalkFX
+      Entry: 7
+      Data: 1|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 2|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGreets
+      Entry: 7
+      Data: 3|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: Welcome to the shop!
+    - Name: 
+      Entry: 1
+      Data: Hello traveler
+    - Name: 
+      Entry: 1
+      Data: Shop smart, shop Knarr
+    - Name: 
+      Entry: 1
+      Data: Haldor's only taken the worthless items. I still have the good stuff.
+    - Name: 
+      Entry: 1
+      Data: Whadya buyin!? Heard that in a game once.
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGreetFX
+      Entry: 7
+      Data: 4|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 5|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 6|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 0
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 7|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 1
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 8|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 2
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 9|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 3
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGoodbye
+      Entry: 7
+      Data: 10|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: See you soon!
+    - Name: 
+      Entry: 1
+      Data: Come back when you like.
+    - Name: 
+      Entry: 1
+      Data: If you see Haldor kick him for me.
+    - Name: 
+      Entry: 1
+      Data: If you need to learn how to talk to an asshole. Just go see Haldor
+    - Name: 
+      Entry: 1
+      Data: Please rate me on Yelp
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGoodbyeFX
+      Entry: 7
+      Data: 11|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 12|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 7
+      Data: 13|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 4
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 14|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 5
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 15|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 6
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 16|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 7
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 17|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 8
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomStartTrade
+      Entry: 7
+      Data: 18|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 1
+      Data: Feel free to look at my wares
+    - Name: 
+      Entry: 1
+      Data: Check out my items.
+    - Name: 
+      Entry: 1
+      Data: "Want the best deals? The trick is to stop thinking of it as \u2018your\u2019
+        money"
+    - Name: 
+      Entry: 1
+      Data: well, they had to do something with the coins
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomStartTradeFX
+      Entry: 7
+      Data: 19|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 20|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomBuy
+      Entry: 7
+      Data: 21|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 1
+    - Name: 
+      Entry: 1
+      Data: Wonderful choice
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomBuyFX
+      Entry: 7
+      Data: 22|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 23|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomSell
+      Entry: 7
+      Data: 24|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: Enjoy
+    - Name: 
+      Entry: 1
+      Data: Here's your things
+    - Name: 
+      Entry: 1
+      Data: Stock up while you can.
+    - Name: 
+      Entry: 1
+      Data: Shop smart, shop Knarr
+    - Name: 
+      Entry: 1
+      Data: i'll spend that on a hot tub and some mead
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomSellFX
+      Entry: 7
+      Data: 25|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 26|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 27|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 9
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 28|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 10
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 29|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 11
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 30|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 12
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_didGreet
+      Entry: 5
+      Data: false
+    - Name: m_didGoodbye
+      Entry: 5
+      Data: false
+    - Name: m_animator
+      Entry: 10
+      Data: 13
+    - Name: m_netview
+      Entry: 10
+      Data: 14
+    - Name: _snapper
+      Entry: 10
+      Data: 15
+    - Name: _store
+      Entry: 10
+      Data: 16
+    - Name: m_headTurnSpeed
+      Entry: 4
+      Data: 3
+    - Name: m_tradeInventory
+      Entry: 7
+      Data: 31|System.Collections.Generic.List`1[[KnarrItem, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_mainStructures
+      Entry: 7
+      Data: 32|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 33|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Wagon
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -4.37
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 34|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Tent
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -4
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_storage
+      Entry: 7
+      Data: 35|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 36|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Chest 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2.78
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -3.45
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 37|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Chest 2
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -1.5
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -1.14
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 38|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Chest 3
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 3.11
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 2.5
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_lighting
+      Entry: 7
+      Data: 39|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 40|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Lamp 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -2.5
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 41|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Lamp 2
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2.5
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 42|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Campfire
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_furniture
+      Entry: 7
+      Data: 43|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 44|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Table
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -2
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 45|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Divan
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_decorations
+      Entry: 7
+      Data: 46|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 47|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Rune 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2.91
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 1.44
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 48|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Rune 2
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -4
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 49|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Rune 3
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -6
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_additionalItems
+      Entry: 7
+      Data: 50|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_decorationRadius
+      Entry: 4
+      Data: 3.62
+    - Name: m_showSpawnGizmos
+      Entry: 5
+      Data: true
+    - Name: m_gizmoSize
+      Entry: 4
+      Data: 0.5
+    - Name: m_spawnedObjects
+      Entry: 7
+      Data: 51|System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_bodyTurnSpeed
+      Entry: 4
+      Data: 1.5
+    - Name: m_bodyTurnThreshold
+      Entry: 4
+      Data: 45
+--- !u!114 &2144933385588188226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1521249158, guid: dad101e73ec14ca448692d03de39660e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_persistent: 1
+  m_distant: 0
+  m_type: 0
+  m_syncInitialScale: 0
+--- !u!114 &2587651869374069044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 712945444, guid: dad101e73ec14ca448692d03de39660e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_exteriorRadius: 5
+  m_noBuild: 1
+  m_noBuildRadiusOverride: 0
+  m_clearArea: 1
+  m_discoverLabel: Knarr The Trader
+  m_applyRandomDamage: 0
+  m_hasInterior: 1
+  m_interiorRadius: 20
+  m_interiorEnvironment: 
+  m_interiorTransform: {fileID: 1922358319500086400}
+  m_useCustomInteriorTransform: 0
+  m_generator: {fileID: 0}
+  m_interiorPrefab: {fileID: 1794989611260239, guid: 20647529ed16c5043a8f78bc594f7c47, type: 3}
+  m_enemyMinLevelOverride: -1
+  m_enemyMaxLevelOverride: -1
+  m_enemyLevelUpOverride: -1
+  m_excludeEnemyLevelOverrideGroups: 
+  m_blockSpawnGroups: 
+  m_biome: 0
+--- !u!114 &8304053873553713425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1214644819, guid: dad101e73ec14ca448692d03de39660e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_offset: 0
+--- !u!114 &4188005534137611702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519121130905713887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5aed9a4da95cb5d4bb29063f343ffb2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &1976010992777743571
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8009983045044031428}
+  m_Layer: 0
+  m_Name: troll_thumbl_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8009983045044031428
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1976010992777743571}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.008819814, y: -0.04388541, z: -0.03927712, w: 0.9982252}
+  m_LocalPosition: {x: -0.013891594, y: -0.061104216, z: -0.11028997}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4085026388648772068}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2278721174421369885
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2637762886978480007}
+  m_Layer: 0
+  m_Name: troll_body_beltl
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2637762886978480007
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2278721174421369885}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0027822144, y: -0.37400305, z: 0.10820657}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4194038644079451302}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2285084910849399036
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8669320743762961741}
+  m_Layer: 0
+  m_Name: troll_legl_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8669320743762961741
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2285084910849399036}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00006102482, y: 0.000061036124, z: -0.0000610445, w: 1}
+  m_LocalPosition: {x: -0.009571169, y: 0.18692295, z: -0.3779502}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4217526583778193605}
+  m_Father: {fileID: 607160615030455737}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2439394859878077370
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4085026388648772068}
+  m_Layer: 0
+  m_Name: troll_thumbl_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4085026388648772068
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2439394859878077370}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.03750694, y: 0.11175773, z: 0.0899678, w: 0.9889435}
+  m_LocalPosition: {x: -0.065018706, y: -0.19704121, z: -0.039192956}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8009983045044031428}
+  m_Father: {fileID: 3131560753717620092}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2571019148715377350
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 342655848493128062}
+  m_Layer: 0
+  m_Name: troll_origin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &342655848493128062
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2571019148715377350}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7070636, y: -1.6075086e-13, z: -0.00008631938, w: 0.7071499}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7171984174067354621}
+  m_Father: {fileID: 2120751015461235051}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2706939754862455797
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4471357031767099557}
+  m_Layer: 0
+  m_Name: troll_clavicleshoulder_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4471357031767099557
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2706939754862455797}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.2355891, y: 0.05018726, z: -0.086897604}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1743859742550144497}
+  - {fileID: 822809442972592629}
+  - {fileID: 4153432688295074694}
+  m_Father: {fileID: 6850718338184934822}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2879156691703530762
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7617779927849285731}
+  m_Layer: 0
+  m_Name: troll_elbow_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7617779927849285731
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2879156691703530762}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.007934742, y: 0.0075074574, z: -0.023865294, w: 0.99965554}
+  m_LocalPosition: {x: 0.27969843, y: 0.014185484, z: -0.23045987}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6889026351113849543}
+  m_Father: {fileID: 4538580981895821265}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2942189565553909994
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6850718338184934822}
+  m_Layer: 0
+  m_Name: troll_clavicle_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6850718338184934822
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2942189565553909994}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000000004423708, y: 0.013061613, z: -0.000000008701901, w: 0.9999147}
+  m_LocalPosition: {x: -0.23762372, y: 0.026785137, z: 0.124773}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4471357031767099557}
+  m_Father: {fileID: 3982245154504666158}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2990152304333895016
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 698383993157915487}
+  m_Layer: 0
+  m_Name: troll_tabardf_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &698383993157915487
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2990152304333895016}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.08880725, y: -0.016174523, z: 0.027923914, w: 0.99552596}
+  m_LocalPosition: {x: 0.0030678068, y: 0.012236171, z: -0.09189749}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7208352947135977898}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3031515655430113742
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1272311596345154017}
+  m_Layer: 0
+  m_Name: troll_beard_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1272311596345154017
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3031515655430113742}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.09174411, y: 0.07132398, z: -0.032467518, w: 0.9926942}
+  m_LocalPosition: {x: 0.0000000017675048, y: -0.040454604, z: -0.0684619}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3926416877083494045}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3050075353685899540
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3982245154504666158}
+  m_Layer: 0
+  m_Name: troll_spine_upper
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3982245154504666158
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3050075353685899540}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.023224404, y: 0.020142067, z: 0.027893722, w: 0.9991381}
+  m_LocalPosition: {x: -0.0005990895, y: 0.034683827, z: 0.23323596}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1331107069364056238}
+  - {fileID: 8398342265988438068}
+  - {fileID: 6850718338184934822}
+  - {fileID: 4761430885497096640}
+  - {fileID: 7476625915071055711}
+  m_Father: {fileID: 4194038644079451302}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3126660802613483341
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7733065703531432946}
+  m_Layer: 0
+  m_Name: troll_ringl_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7733065703531432946
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3126660802613483341}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.061982907, y: -0.22193004, z: 0.017822765, w: 0.9729273}
+  m_LocalPosition: {x: 0.004846991, y: 0.005828738, z: -0.09407255}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3250997144519020135}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3244602739179229680
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3926416877083494045}
+  m_Layer: 0
+  m_Name: troll_beard_mid
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3926416877083494045
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3244602739179229680}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.08155636, y: 0.12255889, z: -0.06816308, w: 0.9867531}
+  m_LocalPosition: {x: 0.0000000033329206, y: -0.076241374, z: -0.1338114}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1272311596345154017}
+  m_Father: {fileID: 2519697995172277161}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3634878655827717725
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4633522274399903115}
+  m_Layer: 0
+  m_Name: troll_middlel_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4633522274399903115
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3634878655827717725}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.011017212, y: -0.11624524, z: -0.07037575, w: 0.9906629}
+  m_LocalPosition: {x: -0.2663754, y: -0.055877525, z: -0.18109107}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 333109085190160111}
+  m_Father: {fileID: 3131560753717620092}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3985383041062243376
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 333109085190160111}
+  m_Layer: 0
+  m_Name: troll_middlel_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &333109085190160111
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3985383041062243376}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.061982907, y: -0.22193004, z: 0.017822765, w: 0.9729273}
+  m_LocalPosition: {x: -0.007056352, y: -0.010688798, z: -0.075895175}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4633522274399903115}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4027730204335671260
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4194038644079451302}
+  m_Layer: 0
+  m_Name: troll_spine_mid
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4194038644079451302
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4027730204335671260}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.004028381, y: -0.012207207, z: 0.052277386, w: 0.9985499}
+  m_LocalPosition: {x: 0.00059909123, y: 0.0010580159, z: 0.21627216}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2637762886978480007}
+  - {fileID: 3982245154504666158}
+  m_Father: {fileID: 8513925881175670128}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4545847187375161573
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7169205678479175963}
+  m_Layer: 0
+  m_Name: troll_neck_02
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7169205678479175963
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4545847187375161573}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.092927255, y: -0.03213544, z: -0.10720973, w: 0.9893624}
+  m_LocalPosition: {x: -0.016344503, y: -0.17877652, z: 0.028909862}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3758775021464131648}
+  m_Father: {fileID: 7476625915071055711}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4557565082623102789
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8398342265988438068}
+  m_Layer: 0
+  m_Name: troll_breast_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8398342265988438068
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4557565082623102789}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000061041435, y: 0.00009155178, z: -0.0000610495, w: 1}
+  m_LocalPosition: {x: 0.29689223, y: -0.2886558, z: -0.2229359}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3982245154504666158}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4570530404554299250
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2450128003687600707}
+  m_Layer: 0
+  m_Name: EyePos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2450128003687600707
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4570530404554299250}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.065, y: 1.862, z: -0.1467843}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1922358319500086400}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4623715107435977698
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7476625915071055711}
+  m_Layer: 0
+  m_Name: troll_neck_01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7476625915071055711
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4623715107435977698}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.019318145, y: 0.00003051991, z: -0.00000001816097, w: 0.9998134}
+  m_LocalPosition: {x: 0.0000000060558327, y: -0.17680958, z: 0.16452406}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7169205678479175963}
+  m_Father: {fileID: 3982245154504666158}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5182841506077477632
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 380948939780895906}
+  m_Layer: 0
+  m_Name: troll_foot_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &380948939780895906
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5182841506077477632}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.025939992, y: -0.05676283, z: 0.0016174476, w: 0.9980494}
+  m_LocalPosition: {x: -0, y: 0, z: -0.00000008478165}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6424002670544325958}
+  m_Father: {fileID: 2818792233577858532}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5313350195424514763
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6206119961604863459}
+  m_Layer: 0
+  m_Name: troll_body_root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6206119961604863459
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5313350195424514763}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: -0.014428139, z: 0.09755199}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8513925881175670128}
+  m_Father: {fileID: 7171984174067354621}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5483816918862410920
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3160598919081972012}
+  - component: {fileID: 3903270091494254190}
+  - component: {fileID: 1109801786592537129}
+  m_Layer: 0
+  m_Name: Troll_Mesh
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3160598919081972012
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5483816918862410920}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2120751015461235051}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &3903270091494254190
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5483816918862410920}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 099a69653b460dd45957f1ccc6244b54, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 4300000, guid: 144517c9c2cc68940844445e252402d1, type: 3}
+  m_Bones:
+  - {fileID: 6346406701052976415}
+  - {fileID: 4642014629452452225}
+  - {fileID: 8686164888485305997}
+  - {fileID: 3131560753717620092}
+  - {fileID: 3250997144519020135}
+  - {fileID: 4085026388648772068}
+  - {fileID: 4633522274399903115}
+  - {fileID: 1172363689161048745}
+  - {fileID: 8009983045044031428}
+  - {fileID: 7733065703531432946}
+  - {fileID: 561174900506635331}
+  - {fileID: 333109085190160111}
+  - {fileID: 6154552118529760150}
+  - {fileID: 7208352947135977898}
+  - {fileID: 698383993157915487}
+  - {fileID: 5309019844578179818}
+  - {fileID: 2687452941207088607}
+  - {fileID: 8706255625342661070}
+  - {fileID: 6889026351113849543}
+  - {fileID: 7617779927849285731}
+  - {fileID: 2385095409628434305}
+  - {fileID: 6531134001752061719}
+  - {fileID: 5419375782495068764}
+  - {fileID: 873831718134546963}
+  - {fileID: 6965476839067327434}
+  - {fileID: 4520970501605853438}
+  - {fileID: 8513925881175670128}
+  - {fileID: 3982245154504666158}
+  - {fileID: 2637762886978480007}
+  - {fileID: 1743859742550144497}
+  - {fileID: 7476625915071055711}
+  - {fileID: 4471357031767099557}
+  - {fileID: 4194038644079451302}
+  - {fileID: 6424002670544325958}
+  - {fileID: 380948939780895906}
+  - {fileID: 6372656834189187490}
+  - {fileID: 5467085871115124658}
+  - {fileID: 5575673778480620371}
+  - {fileID: 6937749287762725229}
+  - {fileID: 4217526583778193605}
+  - {fileID: 607160615030455737}
+  - {fileID: 822809442972592629}
+  - {fileID: 7169205678479175963}
+  - {fileID: 2519697995172277161}
+  - {fileID: 3926416877083494045}
+  - {fileID: 1272311596345154017}
+  - {fileID: 4761430885497096640}
+  - {fileID: 8398342265988438068}
+  - {fileID: 4538580981895821265}
+  - {fileID: 6850718338184934822}
+  - {fileID: 1331107069364056238}
+  - {fileID: 4153432688295074694}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 8513925881175670128}
+  m_AABB:
+    m_Center: {x: 0.17503071, y: 0.2083857, z: -0.1354779}
+    m_Extent: {x: 1.342953, y: 1.1343877, z: 1.0442344}
+  m_DirtyAABB: 0
+--- !u!114 &1109801786592537129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5483816918862410920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc4b029062ba12e4cb6e29523043deee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _renderers:
+  - {fileID: 3903270091494254190}
+  _shaderType: 4
+  DebugOutput: 1
+--- !u!1 &5593276257182214983
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1172363689161048745}
+  m_Layer: 0
+  m_Name: troll_indexl_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1172363689161048745
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5593276257182214983}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.055787213, y: -0.021210147, z: 0.03213564, w: 0.9977}
+  m_LocalPosition: {x: -0.24306752, y: -0.14556855, z: -0.17021132}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 561174900506635331}
+  m_Father: {fileID: 3131560753717620092}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5809000845603676662
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8686164888485305997}
+  m_Layer: 0
+  m_Name: troll_elbow_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8686164888485305997
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5809000845603676662}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0022278011, y: -0.011810397, z: 0.031677436, w: 0.9994259}
+  m_LocalPosition: {x: -0.27969828, y: 0.014185484, z: -0.23045938}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3131560753717620092}
+  m_Father: {fileID: 4153432688295074694}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5810910305028449836
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7208352947135977898}
+  m_Layer: 0
+  m_Name: troll_tabardf_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7208352947135977898
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5810910305028449836}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.37611055, y: 0.08584866, z: -0.086916804, w: 0.91848594}
+  m_LocalPosition: {x: -0, y: -0.33352706, z: -0.3394306}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 698383993157915487}
+  m_Father: {fileID: 6154552118529760150}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5905628041289747339
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6889026351113849543}
+  m_Layer: 0
+  m_Name: troll_arm_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6889026351113849543
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5905628041289747339}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.018890804, y: -0.0972616, z: 0.041993145, w: 0.9941931}
+  m_LocalPosition: {x: 0.37312818, y: -0.10335779, z: -0.21163844}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5419375782495068764}
+  - {fileID: 6531134001752061719}
+  - {fileID: 2385095409628434305}
+  - {fileID: 8706255625342661070}
+  m_Father: {fileID: 7617779927849285731}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5937998879247727484
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5467085871115124658}
+  m_Layer: 0
+  m_Name: troll_legm_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5467085871115124658
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5937998879247727484}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.012054745, y: -0.0010986679, z: 0.09707887, w: 0.9952031}
+  m_LocalPosition: {x: 0.01782872, y: -0.058360253, z: -0.4138524}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2818792233577858532}
+  m_Father: {fileID: 6372656834189187490}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6480342116254406981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6372656834189187490}
+  m_Layer: 0
+  m_Name: troll_legu_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6372656834189187490
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6480342116254406981}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.21057674, y: -0.007904257, z: 0.03653047, w: 0.97686255}
+  m_LocalPosition: {x: 0.21596877, y: 0.008949231, z: -0.14773391}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5467085871115124658}
+  m_Father: {fileID: 6154552118529760150}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6485559625100283915
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8706255625342661070}
+  m_Layer: 0
+  m_Name: troll_weapon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8706255625342661070
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6485559625100283915}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.17801806, y: -0.067349814, z: -0.19686957}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6889026351113849543}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6535250919847723431
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2818792233577858532}
+  m_Layer: 0
+  m_Name: troll_legl_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2818792233577858532
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6535250919847723431}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000061052255, y: 0.00009155603, z: -0.000061034094, w: 1}
+  m_LocalPosition: {x: -0.0032011732, y: 0.0029539804, z: -0.37314835}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 380948939780895906}
+  m_Father: {fileID: 5467085871115124658}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6751176249203536262
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6154552118529760150}
+  m_Layer: 0
+  m_Name: troll_hip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6154552118529760150
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6751176249203536262}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0047608656, y: 0.01260409, z: -0.070344836, w: 0.99743176}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5575673778480620371}
+  - {fileID: 6372656834189187490}
+  - {fileID: 7208352947135977898}
+  - {fileID: 5309019844578179818}
+  m_Father: {fileID: 7171984174067354621}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6842951857863449037
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4642014629452452225}
+  m_Layer: 0
+  m_Name: troll_jaw
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4642014629452452225
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6842951857863449037}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.02566603, y: -0.0014343678, z: -0.026154323, w: 0.99932736}
+  m_LocalPosition: {x: -0, y: -0.022589754, z: -0.08326546}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1476290508797570930}
+  m_Father: {fileID: 6346406701052976415}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6979490377798995682
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1476290508797570930}
+  m_Layer: 0
+  m_Name: troll_beard_root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1476290508797570930
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6979490377798995682}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: -0.17824125, z: -0.20621793}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2519697995172277161}
+  m_Father: {fileID: 4642014629452452225}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7094786374857315668
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4217526583778193605}
+  m_Layer: 0
+  m_Name: troll_foot_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4217526583778193605
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7094786374857315668}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.043305088, y: -0.013794129, z: -0.04394592, w: 0.9979996}
+  m_LocalPosition: {x: 0.000000024223327, y: -0.0000000968933, z: -0.000000048446655}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6937749287762725229}
+  m_Father: {fileID: 8669320743762961741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7185630073334683883
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3131560753717620092}
+  m_Layer: 0
+  m_Name: troll_arm_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3131560753717620092
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7185630073334683883}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.02032514, y: 0.11456549, z: -0.04245089, w: 0.99230015}
+  m_LocalPosition: {x: -0.37312818, y: -0.103357755, z: -0.21163882}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1172363689161048745}
+  - {fileID: 4633522274399903115}
+  - {fileID: 3250997144519020135}
+  - {fileID: 4085026388648772068}
+  m_Father: {fileID: 8686164888485305997}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7203853657292073080
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2519697995172277161}
+  m_Layer: 0
+  m_Name: troll_beard_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2519697995172277161
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7203853657292073080}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0013392558, y: 0.048777547, z: -0.027319487, w: 0.9984351}
+  m_LocalPosition: {x: 0.00000002356408, y: -0.027692398, z: -0.04067891}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3926416877083494045}
+  m_Father: {fileID: 1476290508797570930}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7395316168440085310
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4538580981895821265}
+  m_Layer: 0
+  m_Name: troll_shoulder_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4538580981895821265
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7395316168440085310}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.059480544, y: 0.24259138, z: 0.044434913, w: 0.9672833}
+  m_LocalPosition: {x: 0.01066776, y: 0.00083271926, z: -0.00062244263}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7617779927849285731}
+  m_Father: {fileID: 8905878909102858708}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7729885501304604387
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6965476839067327434}
+  m_Layer: 0
+  m_Name: troll_middler_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6965476839067327434
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7729885501304604387}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.028864183, y: 0.20127237, z: 0.096245445, w: 0.97436804}
+  m_LocalPosition: {x: 0.007055965, y: -0.010688749, z: -0.075895175}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6531134001752061719}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7947307499318249040
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 873831718134546963}
+  m_Layer: 0
+  m_Name: troll_ringr_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &873831718134546963
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7947307499318249040}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.04022158, y: 0.31736365, z: -0.25997695, w: 0.91108423}
+  m_LocalPosition: {x: -0.0048467973, y: 0.0058287685, z: -0.09407255}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2385095409628434305}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8003876264556826573
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6937749287762725229}
+  m_Layer: 0
+  m_Name: troll_toe_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6937749287762725229
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8003876264556826573}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.37455082, y: -0.0000000037253236, z: -0.000000009196895, w: 0.9272064}
+  m_LocalPosition: {x: -0.0776282, y: -0.20528407, z: -0.06179034}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4217526583778193605}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8027531856502020082
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8905878909102858708}
+  m_Layer: 0
+  m_Name: troll_clavicleshoulder_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8905878909102858708
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8027531856502020082}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.24898717, y: -0.0060252803, z: -0.056238234}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4538580981895821265}
+  m_Father: {fileID: 4761430885497096640}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8036383402021912209
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8513925881175670128}
+  m_Layer: 0
+  m_Name: troll_spine_low
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8513925881175670128
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8036383402021912209}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.029511156, y: 0.009063923, z: 0.01684608, w: 0.9993814}
+  m_LocalPosition: {x: 7.569789e-10, y: -0.00791044, z: 0.04452015}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4194038644079451302}
+  m_Father: {fileID: 6206119961604863459}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8057670916108248431
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 561174900506635331}
+  m_Layer: 0
+  m_Name: troll_indexl_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &561174900506635331
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8057670916108248431}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.057831857, y: -0.1384607, z: 0.023834703, w: 0.9883906}
+  m_LocalPosition: {x: -0.009350786, y: -0.020738583, z: -0.08632477}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1172363689161048745}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8217540199160370691
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5575673778480620371}
+  m_Layer: 0
+  m_Name: troll_legu_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5575673778480620371
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8217540199160370691}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.1567735, y: -0.022644728, z: 0.019531826, w: 0.9871818}
+  m_LocalPosition: {x: -0.20523965, y: -0.018487064, z: -0.15255368}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 607160615030455737}
+  m_Father: {fileID: 6154552118529760150}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8271623024654045582
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4761430885497096640}
+  m_Layer: 0
+  m_Name: troll_clavicle_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4761430885497096640
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8271623024654045582}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0007019122, y: -0.03289848, z: 0.023071649, w: 0.9991921}
+  m_LocalPosition: {x: 0.23762372, y: 0.026785137, z: 0.124773}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8905878909102858708}
+  m_Father: {fileID: 3982245154504666158}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8357770086422656470
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2120751015461235051}
+  - component: {fileID: 6946930413201479865}
+  - component: {fileID: 7558565895022002468}
+  m_Layer: 0
+  m_Name: KnarrTheTrader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2120751015461235051
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8357770086422656470}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3160598919081972012}
+  - {fileID: 342655848493128062}
+  m_Father: {fileID: 1922358319500086400}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 5}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!95 &6946930413201479865
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8357770086422656470}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 144517c9c2cc68940844445e252402d1, type: 3}
+  m_Controller: {fileID: 9100000, guid: f46a24e98613d1d47befc203864c7f42, type: 2}
+  m_CullingMode: 1
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 1
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!205 &7558565895022002468
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8357770086422656470}
+  serializedVersion: 2
+  m_LocalReferencePoint: {x: 0.15832472, y: 1.0045762, z: -0.1467843}
+  m_Size: 2.797334
+  m_FadeMode: 1
+  m_AnimateCrossFading: 0
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.05685975
+    fadeTransitionWidth: 0.302
+    renderers:
+    - renderer: {fileID: 3903270091494254190}
+  - screenRelativeHeight: 0.05685975
+    fadeTransitionWidth: 0
+    renderers: []
+  m_Enabled: 1
+--- !u!1 &8362819633542608963
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6531134001752061719}
+  m_Layer: 0
+  m_Name: troll_middler_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6531134001752061719
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8362819633542608963}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.045388572, y: 0.45670584, z: -0.082887255, w: 0.8845843}
+  m_LocalPosition: {x: 0.26637578, y: -0.055877537, z: -0.18109107}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6965476839067327434}
+  m_Father: {fileID: 6889026351113849543}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8389372825384319410
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5309019844578179818}
+  m_Layer: 0
+  m_Name: troll_tabardr_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5309019844578179818
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389372825384319410}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.15600662, y: 0.03518694, z: 0.019165127, w: 0.98694307}
+  m_LocalPosition: {x: 0.0013079583, y: 0.28758243, z: -0.13497102}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2687452941207088607}
+  m_Father: {fileID: 6154552118529760150}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8565349614318403312
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3250997144519020135}
+  m_Layer: 0
+  m_Name: troll_ringl_u
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3250997144519020135
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8565349614318403312}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.011017212, y: -0.11624524, z: -0.07037575, w: 0.9906629}
+  m_LocalPosition: {x: -0.24978301, y: 0.033572312, z: -0.18019035}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7733065703531432946}
+  m_Father: {fileID: 3131560753717620092}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8575669205670342945
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4153432688295074694}
+  m_Layer: 0
+  m_Name: troll_shoulder_l
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4153432688295074694
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8575669205670342945}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.067292124, y: -0.24646316, z: 0.024444891, w: 0.9665041}
+  m_LocalPosition: {x: -0.0106677115, y: 0.0008327132, z: -0.00062244263}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8686164888485305997}
+  m_Father: {fileID: 4471357031767099557}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8630950056898977962
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6424002670544325958}
+  m_Layer: 0
+  m_Name: troll_toe_r
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6424002670544325958
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8630950056898977962}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0010071169, y: -0.000000006519437, z: -0.000030517487, w: 0.9999995}
+  m_LocalPosition: {x: 0.0776282, y: -0.20528407, z: -0.06179034}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 380948939780895906}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8666955901353230365
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 822809442972592629}
+  m_Layer: 0
+  m_Name: troll_shoulder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &822809442972592629
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8666955901353230365}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.044104576, y: 0.0009964871, z: 0.07883007}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4471357031767099557}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

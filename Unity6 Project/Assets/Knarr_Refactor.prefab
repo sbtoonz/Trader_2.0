@@ -1,0 +1,2136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &115368732511484832
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.33960056
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.469818
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_Name
+      value: Knarr_Refactor
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_RootBone
+      value: 
+      objectReference: {fileID: 713875657386982186}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_AABB.m_Center.x
+      value: 0.17503071
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_AABB.m_Center.y
+      value: 0.2083857
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_AABB.m_Center.z
+      value: -0.1354779
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_AABB.m_Extent.x
+      value: 1.342953
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_AABB.m_Extent.y
+      value: 1.1343877
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: m_AABB.m_Extent.z
+      value: 1.0442344
+      objectReference: {fileID: 0}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[1]'
+      value: 
+      objectReference: {fileID: 6724798222553130007}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[2]'
+      value: 
+      objectReference: {fileID: 3178384638498533484}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[3]'
+      value: 
+      objectReference: {fileID: 380297255762241056}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[4]'
+      value: 
+      objectReference: {fileID: 6705423999448006666}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[5]'
+      value: 
+      objectReference: {fileID: 3249710049504169637}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[6]'
+      value: 
+      objectReference: {fileID: 6817212433486083142}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[7]'
+      value: 
+      objectReference: {fileID: 7824838761373952694}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[8]'
+      value: 
+      objectReference: {fileID: 4307716141239387975}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[9]'
+      value: 
+      objectReference: {fileID: 1473604099206121323}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[10]'
+      value: 
+      objectReference: {fileID: 1472856390496736993}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[11]'
+      value: 
+      objectReference: {fileID: 1129025714517871947}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[12]'
+      value: 
+      objectReference: {fileID: 2779783321091891965}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[13]'
+      value: 
+      objectReference: {fileID: 4685011705264585078}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[14]'
+      value: 
+      objectReference: {fileID: 1853667191155731477}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[15]'
+      value: 
+      objectReference: {fileID: 5585989126090854106}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[16]'
+      value: 
+      objectReference: {fileID: 4166005622883601479}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[17]'
+      value: 
+      objectReference: {fileID: 7912708358731073483}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[18]'
+      value: 
+      objectReference: {fileID: 520593952721517164}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[19]'
+      value: 
+      objectReference: {fileID: 4190656488193238954}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[20]'
+      value: 
+      objectReference: {fileID: 7927433091697855870}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[21]'
+      value: 
+      objectReference: {fileID: 2252381317834527012}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[22]'
+      value: 
+      objectReference: {fileID: 7024132409233386300}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[23]'
+      value: 
+      objectReference: {fileID: 6688141603645603564}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[24]'
+      value: 
+      objectReference: {fileID: 5178914891210232238}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[25]'
+      value: 
+      objectReference: {fileID: 8155229180550502853}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[26]'
+      value: 
+      objectReference: {fileID: 713875657386982186}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[27]'
+      value: 
+      objectReference: {fileID: 2373491980439650335}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[28]'
+      value: 
+      objectReference: {fileID: 1956447287307220655}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[29]'
+      value: 
+      objectReference: {fileID: 6894505591170070408}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[30]'
+      value: 
+      objectReference: {fileID: 8512787570181150668}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[31]'
+      value: 
+      objectReference: {fileID: 7749812397873679434}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[32]'
+      value: 
+      objectReference: {fileID: 1708175339456743244}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[33]'
+      value: 
+      objectReference: {fileID: 8073692728598068143}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[34]'
+      value: 
+      objectReference: {fileID: 2473979468357777267}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[35]'
+      value: 
+      objectReference: {fileID: 3732372491741493944}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[36]'
+      value: 
+      objectReference: {fileID: 3183696384663840234}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[37]'
+      value: 
+      objectReference: {fileID: 590904847663490794}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[38]'
+      value: 
+      objectReference: {fileID: 3153835578624682528}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[39]'
+      value: 
+      objectReference: {fileID: 3162731408143905289}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[40]'
+      value: 
+      objectReference: {fileID: 1048187658182473724}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[41]'
+      value: 
+      objectReference: {fileID: 4104170461558356382}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[42]'
+      value: 
+      objectReference: {fileID: 127015692813694411}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[43]'
+      value: 
+      objectReference: {fileID: 8621098599432399599}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[44]'
+      value: 
+      objectReference: {fileID: 3273671635776324423}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[45]'
+      value: 
+      objectReference: {fileID: 4448444614633672790}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[46]'
+      value: 
+      objectReference: {fileID: 3679743577083356731}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[47]'
+      value: 
+      objectReference: {fileID: 19077676545096476}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[48]'
+      value: 
+      objectReference: {fileID: 8316783306074575740}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[49]'
+      value: 
+      objectReference: {fileID: 8658840450752416302}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[50]'
+      value: 
+      objectReference: {fileID: 2837636276783975077}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Bones.Array.data[51]'
+      value: 
+      objectReference: {fileID: 3633317728620126841}
+    - target: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 099a69653b460dd45957f1ccc6244b54, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8022645570770589568}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1493651404132575483}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1103628629367500377}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7006752955803107932}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1678578265642234588}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 402042444382287733}
+    - targetCorrespondingSourceObject: {fileID: -8589561392399881448, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5367252746229263352}
+    - targetCorrespondingSourceObject: {fileID: -8589561392399881448, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6315689269486272438}
+    - targetCorrespondingSourceObject: {fileID: 8956336504353336846, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1205638646670554131}
+    - targetCorrespondingSourceObject: {fileID: -3374433415899901993, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5913169021713469027}
+    - targetCorrespondingSourceObject: {fileID: -3374433415899901993, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5707396546164520966}
+  m_SourcePrefab: {fileID: 100100000, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+--- !u!4 &19077676545096476 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -9089926185175711556, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &127015692813694411 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 25507955667881579, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &380297255762241056 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8872433115632820864, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &437806002058157131 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &520593952721517164 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 477480727666360780, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &590904847663490794 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 696526959181651274, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &671705038440157368 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8589561392399881448, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &5367252746229263352
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 671705038440157368}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 144517c9c2cc68940844445e252402d1, type: 3}
+  m_Controller: {fileID: 9100000, guid: f46a24e98613d1d47befc203864c7f42, type: 2}
+  m_CullingMode: 1
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!205 &6315689269486272438
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 671705038440157368}
+  serializedVersion: 2
+  m_LocalReferencePoint: {x: 0.15832472, y: 1.0045762, z: -0.1467843}
+  m_Size: 2.797334
+  m_FadeMode: 1
+  m_AnimateCrossFading: 0
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.05685975
+    fadeTransitionWidth: 0.302
+    renderers:
+    - renderer: {fileID: 1187945341085363142}
+  - screenRelativeHeight: 0.05685975
+    fadeTransitionWidth: 0
+    renderers: []
+  m_Enabled: 1
+--- !u!4 &713875657386982186 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8614843611519795062, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &961719258013075185 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &8022645570770589568
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961719258013075185}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 2.38
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.16, z: 0}
+--- !u!114 &1493651404132575483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961719258013075185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f29c8340f2b42184ca6853b29ef5855f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 5248099147093257264, guid: 70a21485dd1d0344c8860c39def18570, type: 3}
+    - {fileID: 5248099147093257264, guid: 0d3e5186efe62af4e89260d256d2a4e7, type: 3}
+    - {fileID: 7234588427659894939, guid: b7c585350f5736f4ba5f30bfd414fadb, type: 3}
+    - {fileID: 7234588427659894939, guid: 1199234a07984174b878f9b754736afa, type: 3}
+    - {fileID: 7234588427659894939, guid: 4ad26a6471059274caf81f7bd0205f78, type: 3}
+    - {fileID: 7234588427659894939, guid: 6d306683a31f19c4da59d117283d2a97, type: 3}
+    - {fileID: 7234588427659894939, guid: 18b1a1ea4a3332c46b024a7908cbda54, type: 3}
+    - {fileID: 7234588427659894939, guid: da39deb96cf14a04288c20eaeb3d5d96, type: 3}
+    - {fileID: 7234588427659894939, guid: 5944b259581c3344a84e9381765106fd, type: 3}
+    - {fileID: 7234588427659894939, guid: 6299f3ec46231cb4cb6f0f8b7fcdadd4, type: 3}
+    - {fileID: 7234588427659894939, guid: cb22d59bc9db00b469af2f788dddada7, type: 3}
+    - {fileID: 7234588427659894939, guid: 233d1089491622f4d9a1f4c28c06e66b, type: 3}
+    - {fileID: 7234588427659894939, guid: f9497d5eb516bea4eaa543e98e85896e, type: 3}
+    - {fileID: 5494880942761007943, guid: 3bf1ea413417e5e45a3773756a1d6d93, type: 3}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: m_name
+      Entry: 1
+      Data: Knarr
+    - Name: m_standRange
+      Entry: 4
+      Data: 15
+    - Name: m_greetRange
+      Entry: 4
+      Data: 5
+    - Name: m_byeRange
+      Entry: 4
+      Data: 7.5
+    - Name: m_hideDialogDelay
+      Entry: 4
+      Data: 5
+    - Name: m_randomTalkInterval
+      Entry: 4
+      Data: 240
+    - Name: m_randomTalk
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: You've probably met my cousin
+    - Name: 
+      Entry: 1
+      Data: Have you seen Haldor around?
+    - Name: 
+      Entry: 1
+      Data: You waste most of your money by spending it.
+    - Name: 
+      Entry: 1
+      Data: "Another Viking, I wonder what you\u2019ll want? More weapons? Fine..."
+    - Name: 
+      Entry: 1
+      Data: Shop smart, shop Knarr
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomTalkFX
+      Entry: 7
+      Data: 1|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 2|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGreets
+      Entry: 7
+      Data: 3|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: Welcome to the shop!
+    - Name: 
+      Entry: 1
+      Data: Hello traveler
+    - Name: 
+      Entry: 1
+      Data: Shop smart, shop Knarr
+    - Name: 
+      Entry: 1
+      Data: Haldor's only taken the worthless items. I still have the good stuff.
+    - Name: 
+      Entry: 1
+      Data: Whadya buyin!? Heard that in a game once.
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGreetFX
+      Entry: 7
+      Data: 4|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 5|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 6|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 0
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 7|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 1
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 8|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 2
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 9|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 3
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGoodbye
+      Entry: 7
+      Data: 10|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: See you soon!
+    - Name: 
+      Entry: 1
+      Data: Come back when you like.
+    - Name: 
+      Entry: 1
+      Data: If you see Haldor kick him for me.
+    - Name: 
+      Entry: 1
+      Data: If you need to learn how to talk to an asshole. Just go see Haldor
+    - Name: 
+      Entry: 1
+      Data: Please rate me on Yelp
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomGoodbyeFX
+      Entry: 7
+      Data: 11|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 12|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 7
+      Data: 13|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 4
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 14|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 5
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 15|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 6
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 16|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 7
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 17|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 8
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomStartTrade
+      Entry: 7
+      Data: 18|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 1
+      Data: Feel free to look at my wares
+    - Name: 
+      Entry: 1
+      Data: Check out my items.
+    - Name: 
+      Entry: 1
+      Data: "Want the best deals? The trick is to stop thinking of it as \u2018your\u2019
+        money"
+    - Name: 
+      Entry: 1
+      Data: well, they had to do something with the coins
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomStartTradeFX
+      Entry: 7
+      Data: 19|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 20|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomBuy
+      Entry: 7
+      Data: 21|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 1
+    - Name: 
+      Entry: 1
+      Data: Wonderful choice
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomBuyFX
+      Entry: 7
+      Data: 22|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 23|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomSell
+      Entry: 7
+      Data: 24|System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 5
+    - Name: 
+      Entry: 1
+      Data: Enjoy
+    - Name: 
+      Entry: 1
+      Data: Here's your things
+    - Name: 
+      Entry: 1
+      Data: Stock up while you can.
+    - Name: 
+      Entry: 1
+      Data: Shop smart, shop Knarr
+    - Name: 
+      Entry: 1
+      Data: i'll spend that on a hot tub and some mead
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_randomSellFX
+      Entry: 7
+      Data: 25|EffectList, assembly_valheim
+    - Name: m_effectPrefabs
+      Entry: 7
+      Data: 26|EffectList+EffectData[], assembly_valheim
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 27|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 9
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 28|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 10
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 29|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 11
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 30|EffectList+EffectData, assembly_valheim
+    - Name: m_prefab
+      Entry: 10
+      Data: 12
+    - Name: m_enabled
+      Entry: 5
+      Data: true
+    - Name: m_variant
+      Entry: 3
+      Data: 0
+    - Name: m_attach
+      Entry: 5
+      Data: true
+    - Name: m_follow
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentRotation
+      Entry: 5
+      Data: false
+    - Name: m_inheritParentScale
+      Entry: 5
+      Data: false
+    - Name: m_multiplyParentVisualScale
+      Entry: 5
+      Data: false
+    - Name: m_randomRotation
+      Entry: 5
+      Data: false
+    - Name: m_scale
+      Entry: 5
+      Data: false
+    - Name: m_childTransform
+      Entry: 1
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_didGreet
+      Entry: 5
+      Data: false
+    - Name: m_didGoodbye
+      Entry: 5
+      Data: false
+    - Name: m_animator
+      Entry: 6
+      Data: 
+    - Name: m_netview
+      Entry: 6
+      Data: 
+    - Name: _snapper
+      Entry: 6
+      Data: 
+    - Name: _store
+      Entry: 10
+      Data: 13
+    - Name: m_headTurnSpeed
+      Entry: 4
+      Data: 3
+    - Name: m_tradeInventory
+      Entry: 7
+      Data: 31|System.Collections.Generic.List`1[[KnarrItem, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_mainStructures
+      Entry: 7
+      Data: 32|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 33|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Wagon
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -4.37
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 34|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Tent
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -4
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_storage
+      Entry: 7
+      Data: 35|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 36|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Chest 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2.78
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -3.45
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 37|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Chest 2
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -1.5
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -1.14
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 38|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Chest 3
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 2.5
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_lighting
+      Entry: 7
+      Data: 39|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 40|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Lamp 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -2.5
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 41|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Lamp 2
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2.5
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 42|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Campfire
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_furniture
+      Entry: 7
+      Data: 43|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 44|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Table
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -2
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 45|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Divan
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_decorations
+      Entry: 7
+      Data: 46|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 3
+    - Name: 
+      Entry: 7
+      Data: 47|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Rune 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 2.91
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 1.44
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 48|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: true
+    - Name: name
+      Entry: 1
+      Data: Rune 2
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -4
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 49|SpawnSlot, Trader20
+    - Name: prefab
+      Entry: 6
+      Data: 
+    - Name: enabled
+      Entry: 5
+      Data: false
+    - Name: name
+      Entry: 1
+      Data: Rune 3
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: -6
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_additionalItems
+      Entry: 7
+      Data: 50|System.Collections.Generic.List`1[[SpawnSlot, Trader20]], mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: m_decorationRadius
+      Entry: 4
+      Data: 3.62
+    - Name: m_showSpawnGizmos
+      Entry: 5
+      Data: true
+    - Name: m_gizmoSize
+      Entry: 4
+      Data: 0.5
+    - Name: m_spawnedObjects
+      Entry: 7
+      Data: 51|System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+--- !u!114 &1103628629367500377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961719258013075185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1521249158, guid: dad101e73ec14ca448692d03de39660e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_persistent: 1
+  m_distant: 0
+  m_type: 0
+  m_syncInitialScale: 0
+--- !u!114 &7006752955803107932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961719258013075185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 712945444, guid: dad101e73ec14ca448692d03de39660e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_exteriorRadius: 5
+  m_noBuild: 1
+  m_noBuildRadiusOverride: 0
+  m_clearArea: 1
+  m_discoverLabel: Knarr The Trader
+  m_applyRandomDamage: 0
+  m_hasInterior: 1
+  m_interiorRadius: 20
+  m_interiorEnvironment: 
+  m_interiorTransform: {fileID: 437806002058157131}
+  m_useCustomInteriorTransform: 0
+  m_generator: {fileID: 0}
+  m_interiorPrefab: {fileID: 1794989611260239, guid: 20647529ed16c5043a8f78bc594f7c47, type: 3}
+  m_enemyMinLevelOverride: -1
+  m_enemyMaxLevelOverride: -1
+  m_enemyLevelUpOverride: -1
+  m_excludeEnemyLevelOverrideGroups: 
+  m_blockSpawnGroups: 
+  m_biome: 0
+--- !u!114 &1678578265642234588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961719258013075185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1214644819, guid: dad101e73ec14ca448692d03de39660e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_offset: 0
+--- !u!114 &402042444382287733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961719258013075185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5aed9a4da95cb5d4bb29063f343ffb2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &1048187658182473724 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8137381794511942564, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1129025714517871947 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8200274646418442517, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &1187945341085363142 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1289633398975991910, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1472856390496736993 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7644442186507850431, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1473604099206121323 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7644134282449568565, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1708175339456743244 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1598064473613958380, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1853667191155731477 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1738480977676244917, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1956447287307220655 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1927379223063923983, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2252381317834527012 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2223599126128913028, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2373491980439650335 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -6815765783053812801, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2473979468357777267 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2579586736604286163, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2779783321091891965 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2813088902744922461, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2837636276783975077 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2808153148192993541, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3153835578624682528 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3052723663634764160, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3162731408143905289 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -6161601360532092503, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3178384638498533484 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5944121775346693172, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3183696384663840234 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3294134355653156426, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3249710049504169637 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3206727117265843461, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3273671635776324423 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3240256653252163815, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3633317728620126841 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5479195773310559783, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3679743577083356731 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5581987396026851941, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3732372491741493944 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3627036254286659864, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4104170461558356382 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5085357783656791490, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4166005622883601479 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5167459139012954137, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4190656488193238954 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4301479287933443082, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4307716141239387975 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5021009725123003161, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4448444614633672790 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4889269209882301450, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4685011705264585078 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4655981024988037846, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5178914891210232238 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5063995310911105550, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5585989126090854106 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3738914838523431558, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5814786965725033591 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3374433415899901993, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5913169021713469027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5814786965725033591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 2147295275, guid: 5707493a23124e94e991e0184a3966d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_bodyWeight: 0
+  m_headWeight: 1
+  m_eyesWeight: 0
+  m_smoothTime: 0.3
+--- !u!114 &5707396546164520966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5814786965725033591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f634481f722ec59419377c263b1c4ebd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxAngle: 90
+  bodyRotationSpeed: 30
+  rotationThreshold: 0.8
+--- !u!4 &6688141603645603564 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6721853454358545740, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6705423999448006666 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2551380611630433366, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6724798222553130007 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2537049299343269961, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6817212433486083142 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6846111173005856742, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6894505591170070408 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2434218626997662680, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7024132409233386300 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6981534304453169308, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7749812397873679434 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7644018214378502122, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7824838761373952694 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1364953365071638250, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7912708358731073483 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1416864682330375061, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7927433091697855870 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8041802917794772702, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8073692728598068143 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1039667947545214961, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8155229180550502853 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1101993244862684571, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8316783306074575740 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -940415480090203940, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8512787570181150668 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -595987591358403476, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8621098599432399599 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -703242964884680369, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8658840450752416302 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -453809391390871154, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &9066471560760563118 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8956336504353336846, guid: 74408f14b363d9c4c815e0e331e09188, type: 3}
+  m_PrefabInstance: {fileID: 115368732511484832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1205638646670554131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9066471560760563118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc4b029062ba12e4cb6e29523043deee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _renderers:
+  - {fileID: 1187945341085363142}
+  _shaderType: 4
+  DebugOutput: 1

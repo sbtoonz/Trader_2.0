@@ -12,7 +12,10 @@
     "precompiledReferences": [
         "assembly_valheim.dll",
         "assembly_utils.dll",
-        "assembly_guiutils.dll"
+        "assembly_guiutils.dll",
+        "Sirenix.OdinInspector.Attributes.dll",
+        "Sirenix.Serialization.dll",
+        "Sirenix.Utilities.dll"
     ],
     "autoReferenced": true,
     "defineConstraints": [],

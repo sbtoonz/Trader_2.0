@@ -36,8 +36,9 @@ public class GUIShaderSwapper : MonoBehaviour
 
         if (!litgui)
         {
-            Debug.LogWarning($"[GUIShaderSwapper] Could not find 'litpanel' material! UI will use REPLACE_ materials.");
-            return;
+            // Fallback: use the default UI material (renders correctly in Valheim's pipeline)
+            litgui = Canvas.GetDefaultCanvasMaterial();
+            Debug.LogWarning($"[GUIShaderSwapper] Could not find 'litpanel' material — using default Canvas material as fallback.");
         }
 
         if (Images != null)

@@ -41,9 +41,7 @@ public class DragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndD
     /// <inheritdoc />
     public void OnBeginDrag (PointerEventData eventData)
     {
-        panelRectTransform!.SetAsLastSibling ();
         RectTransformUtility.ScreenPointToLocalPointInRectangle (panelRectTransform, eventData.position, eventData.pressEventCamera, out pointerOffset);
- 
     }
  
     #endregion
